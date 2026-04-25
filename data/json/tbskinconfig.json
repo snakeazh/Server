@@ -1,0 +1,70 @@
+[
+  {
+    "Id": 3000001,
+    "Name": "风暴游侠",
+    "Icon": "LingPainting",
+    "Spine": "SkeletonGraphic_Ling",
+    "SpineScale": 1,
+    "IllustrationSpine": "SkeletonGraphic_Ling_Illustration",
+    "IllustrationScale": 0.4,
+    "IllustrationSpineScale": 1,
+    "Desc": "无属性加成",
+    "ActsOnCard": 2010002,
+    "Attributes": []
+  },
+  {
+    "Id": 3000002,
+    "Name": "幻棱",
+    "Icon": "HuanLeng",
+    "Spine": "SkeletonGraphic_Ling",
+    "SpineScale": 1,
+    "IllustrationSpine": "SkeletonGraphic_Ling_Illustration",
+    "IllustrationScale": 0.8,
+    "IllustrationSpineScale": 1,
+    "Desc": "翎攻击力+10\\n攻击速度+100",
+    "ActsOnCard": 2010002,
+    "UnlockItemId": 1180002,
+    "Attributes": [
+      {
+        "Type": 2,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 2010002,
+        "ProbabilityTrigger": 0
+      },
+      {
+        "Type": 4,
+        "Value": 100,
+        "ValueType": 1,
+        "EffectParam": 2010002,
+        "ProbabilityTrigger": 0
+      }
+    ]
+  },
+  {
+    "Id": 3000003,
+    "Name": "流浪剑客",
+    "Icon": "XiLanPainting",
+    "Spine": "SkeletonGraphic_Xilan",
+    "SpineScale": 1,
+    "IllustrationSpine": "SkeletonGraphic_XiLan_Illustration",
+    "IllustrationScale": 0.4,
+    "IllustrationSpineScale": 0.4,
+    "Desc": "无属性加成",
+    "ActsOnCard": 2010001,
+    "Attributes": []
+  },
+  {
+    "Id": 3000004,
+    "Name": "月痕圣女",
+    "Icon": "YiLaiYaPaintingBig",
+    "Spine": "",
+    "SpineScale": 0,
+    "IllustrationSpine": "",
+    "IllustrationScale": 0.4,
+    "IllustrationSpineScale": 0,
+    "Desc": "无属性加成",
+    "ActsOnCard": 2010005,
+    "Attributes": []
+  }
+]

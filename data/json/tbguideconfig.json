@@ -1,0 +1,126 @@
+[
+  {
+    "Id": 1,
+    "PreId": 0,
+    "Type": 19,
+    "Name": "设置形象",
+    "StepList": [
+      {
+        "Step": 1,
+        "Type": 19,
+        "TipType": 0,
+        "ArrowOneType": 4,
+        "ArrowTwoType": 4,
+        "CompleteNextStep": 0,
+        "AddMask": 0,
+        "TipText": "",
+        "Duration": 0,
+        "Icon": "",
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "HighLightSize": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "TypingSpeed": 0,
+        "LoadScale": 0,
+        "GuideUI": "",
+        "GuideUITwo": "",
+        "SceneType": 0
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "PreId": 1,
+    "Type": 0,
+    "Name": "引导关卡",
+    "StepList": [
+      {
+        "Step": 1,
+        "Type": 1,
+        "TipType": 4,
+        "ArrowOneType": 4,
+        "ArrowTwoType": 4,
+        "CompleteNextStep": 1,
+        "AddMask": 1,
+        "TipText": "下方卡牌是战斗中可释放的技能卡牌,可以点击或拖动至任意位置来进行释放!",
+        "Duration": 0,
+        "Icon": "",
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "HighLightSize": {
+          "x": 3000,
+          "y": 400,
+          "z": 0
+        },
+        "TypingSpeed": 0,
+        "LoadScale": 0,
+        "GuideUI": "GameLand/BottomLand/Canvas/CardSlot",
+        "GuideUITwo": "",
+        "SceneType": 0
+      },
+      {
+        "Step": 5,
+        "Type": 5,
+        "TipType": 4,
+        "ArrowOneType": 2,
+        "ArrowTwoType": 4,
+        "CompleteNextStep": 1,
+        "AddMask": 0,
+        "TipText": "你可以点击该按钮消耗货币来提升流派战力!",
+        "Duration": 0,
+        "Icon": "",
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "HighLightSize": {
+          "x": 300,
+          "y": 300,
+          "z": 0
+        },
+        "TypingSpeed": 0,
+        "LoadScale": 0,
+        "GuideUI": "GameLand/BottomLand/Canvas/BuyChoose/BuySchoolBtn",
+        "GuideUITwo": "GameLand/BottomLand/Canvas/BuyChoose/BuySchoolBtn",
+        "SceneType": 0
+      },
+      {
+        "Step": 8,
+        "Type": 8,
+        "TipType": 4,
+        "ArrowOneType": 2,
+        "ArrowTwoType": 4,
+        "CompleteNextStep": 0,
+        "AddMask": 0,
+        "TipText": "购买流派卡后，可以点击此处查看当前流派等级以及流派效果!",
+        "Duration": 0,
+        "Icon": "",
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "HighLightSize": {
+          "x": 300,
+          "y": 500,
+          "z": 0
+        },
+        "TypingSpeed": 0,
+        "LoadScale": 0,
+        "GuideUI": "GameLandUI/Schools/Viewport/Content/SchoolCard(Clone)",
+        "GuideUITwo": "",
+        "SceneType": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "Id": 4000001,
+    "ConditionType": 0,
+    "ConditionParam": "",
+    "ConditionValue": 5,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 1,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 4000002,
+    "ConditionType": 7,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0.1,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 4000003,
+    "ConditionType": 9,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0.1,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 4000004,
+    "ConditionType": 1,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0.5,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 4000005,
+    "ConditionType": 15,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 1
+  },
+  {
+    "Id": 4000006,
+    "ConditionType": 16,
+    "ConditionParam": "",
+    "ConditionValue": 100,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 1,
+    "IsNotAchievedCall": 1
+  },
+  {
+    "Id": 4000007,
+    "ConditionType": 7,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 4000008,
+    "ConditionType": 9,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0.1,
+    "IsRecord": 1,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000002,
+    "ConditionType": 6,
+    "ConditionParam": "",
+    "ConditionValue": 2,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000003,
+    "ConditionType": 1,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 1,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000004,
+    "ConditionType": 7,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0.5,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000005,
+    "ConditionType": 3,
+    "ConditionParam": "",
+    "ConditionValue": 10,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000006,
+    "ConditionType": 5,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000007,
+    "ConditionType": 3,
+    "ConditionParam": "",
+    "ConditionValue": 5,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000008,
+    "ConditionType": 12,
+    "ConditionParam": "SoldierAtk",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000009,
+    "ConditionType": 9,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000010,
+    "ConditionType": 12,
+    "ConditionParam": "SoldierAtkSpeed",
+    "ConditionValue": 0.1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000011,
+    "ConditionType": 12,
+    "ConditionParam": "CardMpSpeed",
+    "ConditionValue": 10,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000012,
+    "ConditionType": 13,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 3000013,
+    "ConditionType": 14,
+    "ConditionParam": "",
+    "ConditionValue": 1,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 100001,
+    "ConditionType": 17,
+    "ConditionParam": "",
+    "ConditionValue": 2,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 100002,
+    "ConditionType": 18,
+    "ConditionParam": "",
+    "ConditionValue": 10,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 100003,
+    "ConditionType": 19,
+    "ConditionParam": "",
+    "ConditionValue": 15,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  },
+  {
+    "Id": 100004,
+    "ConditionType": 19,
+    "ConditionParam": "",
+    "ConditionValue": 25,
+    "ProbabilityTrigger": 0,
+    "IsRecord": 0,
+    "IsNotAchievedCall": 0
+  }
+]

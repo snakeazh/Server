@@ -1,0 +1,26 @@
+name: gameserver-stack
+
+services:
+  redis:
+    image: docker.m.daocloud.io/library/redis:7.2-alpine
+    container_name: gs-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - gs_net
+
+volumes:
+  redis_data:
+
+networks:
+  gs_net:
+    driver: bridge

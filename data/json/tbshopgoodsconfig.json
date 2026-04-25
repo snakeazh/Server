@@ -1,0 +1,1096 @@
+[
+  {
+    "Id": 8000001,
+    "ShopId": 10001,
+    "Quality": 0,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [],
+    "BuyItemId": 0,
+    "BuyItemNum": 0,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一堆金币",
+    "Shopgoodsicon": "",
+    "Desc": "这是一堆金币",
+    "Category": "",
+    "State": 0
+  },
+  {
+    "Id": 8020001,
+    "ShopId": 10002,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010005,
+        "Num": 6
+      }
+    ],
+    "BuyItemId": 1010007,
+    "BuyItemNum": 60,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "点券",
+    "Shopgoodsicon": "CouponOne",
+    "Desc": "60点券",
+    "Category": "点卷",
+    "State": 0
+  },
+  {
+    "Id": 8020002,
+    "ShopId": 10002,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010005,
+        "Num": 30
+      }
+    ],
+    "BuyItemId": 1010007,
+    "BuyItemNum": 300,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一堆点券",
+    "Shopgoodsicon": "CouponTwo",
+    "Desc": "300点券",
+    "Category": "点卷",
+    "State": 0
+  },
+  {
+    "Id": 8020003,
+    "ShopId": 10002,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010005,
+        "Num": 98
+      }
+    ],
+    "BuyItemId": 1010007,
+    "BuyItemNum": 980,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一袋点券",
+    "Shopgoodsicon": "CouponThree",
+    "Desc": "980点券",
+    "Category": "点卷",
+    "State": 0
+  },
+  {
+    "Id": 8020004,
+    "ShopId": 10002,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010005,
+        "Num": 128
+      }
+    ],
+    "BuyItemId": 1010007,
+    "BuyItemNum": 1280,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一袋点券",
+    "Shopgoodsicon": "CouponFour",
+    "Desc": "1280点券",
+    "Category": "点卷",
+    "State": 0
+  },
+  {
+    "Id": 8020005,
+    "ShopId": 10002,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010005,
+        "Num": 328
+      }
+    ],
+    "BuyItemId": 1010007,
+    "BuyItemNum": 3280,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一箱点券",
+    "Shopgoodsicon": "CouponFive",
+    "Desc": "3280点券",
+    "Category": "点卷",
+    "State": 0
+  },
+  {
+    "Id": 8020006,
+    "ShopId": 10002,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010005,
+        "Num": 648
+      }
+    ],
+    "BuyItemId": 1010007,
+    "BuyItemNum": 6480,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一箱点券",
+    "Shopgoodsicon": "CouponSix",
+    "Desc": "6480点券",
+    "Category": "点卷",
+    "State": 0
+  },
+  {
+    "Id": 8020007,
+    "ShopId": 10002,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010007,
+        "Num": 60
+      }
+    ],
+    "BuyItemId": 1010002,
+    "BuyItemNum": 600,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "钻石",
+    "Shopgoodsicon": "DiamondOneNor",
+    "Desc": "600钻石",
+    "Category": "钻石",
+    "State": 0
+  },
+  {
+    "Id": 8020008,
+    "ShopId": 10002,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010007,
+        "Num": 300
+      }
+    ],
+    "BuyItemId": 1010002,
+    "BuyItemNum": 3000,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一堆钻石",
+    "Shopgoodsicon": "DiamondTwo",
+    "Desc": "3000钻石",
+    "Category": "钻石",
+    "State": 0
+  },
+  {
+    "Id": 8020009,
+    "ShopId": 10002,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010007,
+        "Num": 980
+      }
+    ],
+    "BuyItemId": 1010002,
+    "BuyItemNum": 9800,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一袋钻石",
+    "Shopgoodsicon": "DiamondThree",
+    "Desc": "9800钻石",
+    "Category": "钻石",
+    "State": 0
+  },
+  {
+    "Id": 8020010,
+    "ShopId": 10002,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010007,
+        "Num": 1280
+      }
+    ],
+    "BuyItemId": 1010002,
+    "BuyItemNum": 12800,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一袋钻石",
+    "Shopgoodsicon": "DiamondFour",
+    "Desc": "12800钻石",
+    "Category": "钻石",
+    "State": 0
+  },
+  {
+    "Id": 8020011,
+    "ShopId": 10002,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010007,
+        "Num": 3280
+      }
+    ],
+    "BuyItemId": 1010002,
+    "BuyItemNum": 32800,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一箱钻石",
+    "Shopgoodsicon": "DiamondFive",
+    "Desc": "32800钻石",
+    "Category": "钻石",
+    "State": 0
+  },
+  {
+    "Id": 8020012,
+    "ShopId": 10002,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010007,
+        "Num": 6480
+      }
+    ],
+    "BuyItemId": 1010002,
+    "BuyItemNum": 64800,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一箱钻石",
+    "Shopgoodsicon": "DiamondSix",
+    "Desc": "64800钻石",
+    "Category": "钻石",
+    "State": 0
+  },
+  {
+    "Id": 8030001,
+    "ShopId": 10003,
+    "Quality": 1,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 50
+      }
+    ],
+    "BuyItemId": 1010001,
+    "BuyItemNum": 500,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "金币",
+    "Shopgoodsicon": "GoldOneNor",
+    "Desc": "500金币",
+    "Category": "金币",
+    "State": 0
+  },
+  {
+    "Id": 8030002,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 250
+      }
+    ],
+    "BuyItemId": 1010001,
+    "BuyItemNum": 2500,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一堆金币",
+    "Shopgoodsicon": "GoldTwo",
+    "Desc": "2500金币",
+    "Category": "金币",
+    "State": 0
+  },
+  {
+    "Id": 8030003,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1010001,
+    "BuyItemNum": 5000,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一袋金币",
+    "Shopgoodsicon": "GoldThree",
+    "Desc": "5000金币",
+    "Category": "金币",
+    "State": 0
+  },
+  {
+    "Id": 8030004,
+    "ShopId": 10003,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 2500
+      }
+    ],
+    "BuyItemId": 1010001,
+    "BuyItemNum": 25000,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一袋金币",
+    "Shopgoodsicon": "GoldFour",
+    "Desc": "25000金币",
+    "Category": "金币",
+    "State": 0
+  },
+  {
+    "Id": 8030005,
+    "ShopId": 10003,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 5000
+      }
+    ],
+    "BuyItemId": 1010001,
+    "BuyItemNum": 50000,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一箱金币",
+    "Shopgoodsicon": "GoldFive",
+    "Desc": "50000金币",
+    "Category": "金币",
+    "State": 0
+  },
+  {
+    "Id": 8030006,
+    "ShopId": 10003,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 0,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 25000
+      }
+    ],
+    "BuyItemId": 1010001,
+    "BuyItemNum": 250000,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "一箱金币",
+    "Shopgoodsicon": "GoldSix",
+    "Desc": "250000金币",
+    "Category": "金币",
+    "State": 0
+  },
+  {
+    "Id": 8030008,
+    "ShopId": 10003,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 3,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 100
+      }
+    ],
+    "BuyItemId": 1010003,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "体力",
+    "Shopgoodsicon": "PhysicalStrengthGoods",
+    "Desc": "10个体力",
+    "Category": "体力",
+    "State": 0
+  },
+  {
+    "Id": 8030009,
+    "ShopId": 10003,
+    "Quality": 1,
+    "LimitType": 0,
+    "LimitNum": 10,
+    "BuyConsumes": [
+      {
+        "Id": 1010001,
+        "Num": 2500
+      }
+    ],
+    "BuyItemId": 1010008,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "普通经验丸",
+    "Shopgoodsicon": "ExpNormal",
+    "Desc": "5个普通经验丸",
+    "Category": "经验丸",
+    "State": 0
+  },
+  {
+    "Id": 8030010,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 5,
+    "BuyConsumes": [
+      {
+        "Id": 1010001,
+        "Num": 7500
+      }
+    ],
+    "BuyItemId": 1010009,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "稀有经验丸",
+    "Shopgoodsicon": "ExpRare",
+    "Desc": "5个稀有经验丸",
+    "Category": "经验丸",
+    "State": 0
+  },
+  {
+    "Id": 8030011,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 5,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 1500
+      }
+    ],
+    "BuyItemId": 1010009,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "稀有经验丸",
+    "Shopgoodsicon": "ExpRare",
+    "Desc": "10个稀有经验丸",
+    "Category": "经验丸",
+    "State": 0
+  },
+  {
+    "Id": 8030012,
+    "ShopId": 10003,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 10,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 5000
+      }
+    ],
+    "BuyItemId": 1010010,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "史诗经验丸",
+    "Shopgoodsicon": "ExpEpic",
+    "Desc": "10个史诗经验丸",
+    "Category": "经验丸",
+    "State": 0
+  },
+  {
+    "Id": 8030013,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020010,
+    "BuyItemNum": 50,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "天赋石",
+    "Shopgoodsicon": "AbilityStone",
+    "Desc": "50个天赋石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030014,
+    "ShopId": 10003,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 1,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020011,
+    "BuyItemNum": 1,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "高级天赋石",
+    "Shopgoodsicon": "MagicalTalentStone",
+    "Desc": "1个高级天赋石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030015,
+    "ShopId": 10003,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 3,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 1000
+      }
+    ],
+    "BuyItemId": 1020011,
+    "BuyItemNum": 1,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "高级天赋石",
+    "Shopgoodsicon": "MagicalTalentStone",
+    "Desc": "1个高级天赋石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030016,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 10,
+    "BuyConsumes": [
+      {
+        "Id": 1010001,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020001,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "锻造石",
+    "Shopgoodsicon": "SmithingStone",
+    "Desc": "5个锻造石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030022,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020001,
+    "BuyItemNum": 50,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "锻造石",
+    "Shopgoodsicon": "SmithingStone",
+    "Desc": "50个锻造石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030028,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020012,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "洗炼石",
+    "Shopgoodsicon": "ReforgingStone",
+    "Desc": "10个洗炼石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030029,
+    "ShopId": 10003,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020007,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "稀有突破书",
+    "Shopgoodsicon": "RareForgingScroll",
+    "Desc": "10个稀有突破书",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030030,
+    "ShopId": 10003,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 6,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 2000
+      }
+    ],
+    "BuyItemId": 1020008,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "史诗突破书",
+    "Shopgoodsicon": "EpicForgingScroll",
+    "Desc": "10个史诗突破书",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8030031,
+    "ShopId": 10003,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 3,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 10000
+      }
+    ],
+    "BuyItemId": 1020009,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "传说突破书",
+    "Shopgoodsicon": "LegendForgingScroll",
+    "Desc": "5个传说突破书",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8040001,
+    "ShopId": 10004,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 1,
+    "BuyConsumes": [],
+    "BuyItemId": 1060001,
+    "BuyItemNum": 1,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "流浪剑客",
+    "Shopgoodsicon": "XiLanPainting",
+    "Desc": "获得英灵-流浪剑客\"西岚\"",
+    "Category": "英灵",
+    "State": 0
+  },
+  {
+    "Id": 8040002,
+    "ShopId": 10004,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 1,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 5000
+      }
+    ],
+    "BuyItemId": 1060003,
+    "BuyItemNum": 1,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "幽邃法师",
+    "Shopgoodsicon": "LuJiaPainting",
+    "Desc": "获得英灵-幽邃法师\"露嘉\"",
+    "Category": "英灵",
+    "State": 0
+  },
+  {
+    "Id": 8040003,
+    "ShopId": 10004,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 1,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 5000
+      }
+    ],
+    "BuyItemId": 1060005,
+    "BuyItemNum": 1,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "月痕圣女",
+    "Shopgoodsicon": "YiLaiYaPainting",
+    "Desc": "获得英灵-月痕圣女\"伊莱娅\"",
+    "Category": "英灵",
+    "State": 0
+  },
+  {
+    "Id": 8050078,
+    "ShopId": 10005,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 10,
+    "BuyConsumes": [
+      {
+        "Id": 1010001,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020001,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "锻造石",
+    "Shopgoodsicon": "SmithingStone",
+    "Desc": "5个锻造石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8050084,
+    "ShopId": 10005,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020001,
+    "BuyItemNum": 50,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "锻造石",
+    "Shopgoodsicon": "SmithingStone",
+    "Desc": "50个锻造石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8050090,
+    "ShopId": 10005,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020012,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "洗炼石",
+    "Shopgoodsicon": "ReforgingStone",
+    "Desc": "10个洗炼石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8050091,
+    "ShopId": 10005,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020007,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "稀有突破石",
+    "Shopgoodsicon": "RareForgingScroll",
+    "Desc": "10个稀有突破石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8050092,
+    "ShopId": 10005,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 6,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 2000
+      }
+    ],
+    "BuyItemId": 1020008,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "史诗突破石",
+    "Shopgoodsicon": "EpicForgingScroll",
+    "Desc": "10个史诗突破石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8050093,
+    "ShopId": 10005,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 3,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 10000
+      }
+    ],
+    "BuyItemId": 1020009,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "传说突破石",
+    "Shopgoodsicon": "LegendForgingScroll",
+    "Desc": "5个传说突破石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8060001,
+    "ShopId": 10006,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 10,
+    "BuyConsumes": [
+      {
+        "Id": 1010001,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020001,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "锻造石",
+    "Shopgoodsicon": "SmithingStone",
+    "Desc": "5个锻造石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8060002,
+    "ShopId": 10006,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020001,
+    "BuyItemNum": 50,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "锻造石",
+    "Shopgoodsicon": "SmithingStone",
+    "Desc": "50个锻造石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8060003,
+    "ShopId": 10006,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020012,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "洗炼石",
+    "Shopgoodsicon": "ReforgingStone",
+    "Desc": "10个洗炼石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8060004,
+    "ShopId": 10006,
+    "Quality": 2,
+    "LimitType": 0,
+    "LimitNum": 12,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 500
+      }
+    ],
+    "BuyItemId": 1020007,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "稀有突破石",
+    "Shopgoodsicon": "RareForgingScroll",
+    "Desc": "10个稀有突破石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8060005,
+    "ShopId": 10006,
+    "Quality": 3,
+    "LimitType": 0,
+    "LimitNum": 6,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 2000
+      }
+    ],
+    "BuyItemId": 1020008,
+    "BuyItemNum": 10,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "史诗突破石",
+    "Shopgoodsicon": "EpicForgingScroll",
+    "Desc": "10个史诗突破石",
+    "Category": "材料",
+    "State": 0
+  },
+  {
+    "Id": 8060006,
+    "ShopId": 10006,
+    "Quality": 4,
+    "LimitType": 0,
+    "LimitNum": 3,
+    "BuyConsumes": [
+      {
+        "Id": 1010002,
+        "Num": 10000
+      }
+    ],
+    "BuyItemId": 1020009,
+    "BuyItemNum": 5,
+    "LockRefreshConsume": [],
+    "LockRefreshTime": 0,
+    "RefreshWeight": 0,
+    "Name": "传说突破石",
+    "Shopgoodsicon": "LegendForgingScroll",
+    "Desc": "5个传说突破石",
+    "Category": "材料",
+    "State": 0
+  }
+]

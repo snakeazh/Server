@@ -1,0 +1,154 @@
+[
+  {
+    "GameFps": 120,
+    "GameLifeBackgroundTime": 600,
+    "GameResetHour": 5,
+    "GemFuinGameWinNum": 1024,
+    "GemFuinGameDailyNum": 3,
+    "GemFuinGameRewardProgress": [
+      256,
+      512,
+      1024
+    ],
+    "GemFuinGameGridIconList": [
+      {
+        "Num": 2,
+        "Icon": "Game2"
+      },
+      {
+        "Num": 4,
+        "Icon": "Game4"
+      },
+      {
+        "Num": 8,
+        "Icon": "Game8"
+      },
+      {
+        "Num": 16,
+        "Icon": "Game16"
+      },
+      {
+        "Num": 32,
+        "Icon": "Game32"
+      },
+      {
+        "Num": 64,
+        "Icon": "Game64"
+      },
+      {
+        "Num": 128,
+        "Icon": "Game128"
+      },
+      {
+        "Num": 256,
+        "Icon": "Game256"
+      },
+      {
+        "Num": 512,
+        "Icon": "Game512"
+      },
+      {
+        "Num": 1024,
+        "Icon": "Game1024"
+      }
+    ],
+    "GemFuinGameRewardQualityTypeList": [
+      2,
+      3,
+      4
+    ],
+    "GameMainButtonList": [
+      {
+        "Type": "Shop",
+        "Name": "Store"
+      },
+      {
+        "Type": "Battle",
+        "Name": "Fighting"
+      },
+      {
+        "Type": "Card",
+        "Name": "IllustratedBook"
+      },
+      {
+        "Type": "Challenge",
+        "Name": "SecretRealm"
+      }
+    ],
+    "PlayerMainButtonList": [
+      {
+        "Type": 0,
+        "Icon": "CardGroupTwo",
+        "Name": "卡组"
+      },
+      {
+        "Type": 25,
+        "Icon": "MainPlayer",
+        "Name": "轮语者"
+      },
+      {
+        "Type": 26,
+        "Icon": "LearnTalent",
+        "Name": "天赋"
+      }
+    ],
+    "ChooseQualityTypeColors": [
+      {
+        "Type": 0,
+        "Color": {
+          "x": 136,
+          "y": 145,
+          "z": 151
+        }
+      },
+      {
+        "Type": 1,
+        "Color": {
+          "x": 136,
+          "y": 145,
+          "z": 151
+        }
+      },
+      {
+        "Type": 2,
+        "Color": {
+          "x": 20,
+          "y": 0,
+          "z": 196
+        }
+      },
+      {
+        "Type": 3,
+        "Color": {
+          "x": 109,
+          "y": 0,
+          "z": 136
+        }
+      },
+      {
+        "Type": 4,
+        "Color": {
+          "x": 196,
+          "y": 52,
+          "z": 0
+        }
+      },
+      {
+        "Type": 5,
+        "Color": {
+          "x": 165,
+          "y": 41,
+          "z": 40
+        }
+      },
+      {
+        "Type": 6,
+        "Color": {
+          "x": 165,
+          "y": 41,
+          "z": 40
+        }
+      }
+    ]
+  }
+]

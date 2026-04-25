@@ -1,0 +1,100 @@
+[
+  {
+    "MainAttributeType": 0,
+    "Icon": "Strength",
+    "Name": "力量",
+    "ValueLimit": {
+      "Minimum": 0,
+      "Maximum": 1000000
+    },
+    "Algorithm": "加法",
+    "Category": 0,
+    "DisplayType": 1,
+    "ConvertToBaseAttributes": [
+      {
+        "Type": 2,
+        "Value": 1,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      },
+      {
+        "Type": 5,
+        "Value": 0.05,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ]
+  },
+  {
+    "MainAttributeType": 1,
+    "Icon": "Dexterity",
+    "Name": "敏捷",
+    "ValueLimit": {
+      "Minimum": 0,
+      "Maximum": 1000000
+    },
+    "Algorithm": "加法",
+    "Category": 0,
+    "DisplayType": 1,
+    "ConvertToBaseAttributes": [
+      {
+        "Type": 2,
+        "Value": 1,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      },
+      {
+        "Type": 4,
+        "Value": 0.05,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      },
+      {
+        "Type": 16,
+        "Value": 0.05,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ]
+  },
+  {
+    "MainAttributeType": 2,
+    "Icon": "Intelligence",
+    "Name": "智力",
+    "ValueLimit": {
+      "Minimum": 0,
+      "Maximum": 1000000
+    },
+    "Algorithm": "加法",
+    "Category": 0,
+    "DisplayType": 1,
+    "ConvertToBaseAttributes": [
+      {
+        "Type": 2,
+        "Value": 1,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      },
+      {
+        "Type": 3,
+        "Value": 1,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      },
+      {
+        "Type": 6,
+        "Value": 0.05,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ]
+  }
+]

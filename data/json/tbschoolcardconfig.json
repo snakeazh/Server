@@ -1,0 +1,4091 @@
+[
+  {
+    "Id": 11101,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      103
+    ],
+    "Name": "暴击提升",
+    "Icon": "CriticalRateBoost",
+    "Desc": "所有英灵暴击率<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 7,
+            "Value": 0.02,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵暴击率<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 7,
+            "Value": 0.04,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵暴击率<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 7,
+            "Value": 0.08,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵暴击率<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11102,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      104
+    ],
+    "Name": "技能提升",
+    "Icon": "SkillBoost",
+    "Desc": "所有技能基础伤害<color=#FFFF00>+{Attribute1}</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 10,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能基础伤害<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 20,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能基础伤害<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 40,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能基础伤害<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11103,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      101
+    ],
+    "Name": "攻击强化",
+    "Icon": "AttackEnhancement",
+    "Desc": "所有英灵攻击力<color=#FFFF00>+{Attribute1}</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 20,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击力<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 40,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击力<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 80,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击力<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11104,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      101
+    ],
+    "Name": "魔法强化",
+    "Icon": "MagicEnhancement",
+    "Desc": "所有英灵魔法强度<color=#FFFF00>+{Attribute1}</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 3,
+            "Value": 10,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法强度<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 3,
+            "Value": 20,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法强度<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 3,
+            "Value": 40,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法强度<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11105,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      102
+    ],
+    "Name": "攻速强化",
+    "Icon": "HasteEnhancement",
+    "Desc": "所有英灵攻击速度<color=#FFFF00>+{Attribute1}</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 10,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击速度<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 20,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击速度<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 40,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击速度<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11106,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      105
+    ],
+    "Name": "物理穿透",
+    "Icon": "PhysicalPenetration",
+    "Desc": "所有英灵物理穿透<color=#FFFF00>+{Attribute1}</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 50,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵物理穿透<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵物理穿透<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 150,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵物理穿透<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11107,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      105
+    ],
+    "Name": "魔法穿透",
+    "Icon": "MagicPenetration",
+    "Desc": "所有英灵魔法穿透<color=#FFFF00>+{Attribute1}</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 11,
+            "Value": 50,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法穿透<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 11,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法穿透<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 11,
+            "Value": 150,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法穿透<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11108,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      104
+    ],
+    "Name": "冷却缩减",
+    "Icon": "CoolingReduction",
+    "Desc": "所有技能冷却时间<color=#FFFF00>{Attribute1}秒</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -0.5,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能冷却时间<color=#CC0000>{Attribute1}秒</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能冷却时间<color=#CC0000>{Attribute1}秒</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能冷却时间<color=#CC0000>{Attribute1}秒</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11109,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      106
+    ],
+    "Name": "生命强化",
+    "Icon": "LifeEnhancement",
+    "Desc": "所有英灵最大生命值<color=#FFFF00>+{Attribute1}</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 0,
+            "Value": 10,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵最大生命值<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 0,
+            "Value": 20,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵最大生命值<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 0,
+            "Value": 30,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵最大生命值<color=#CC0000>+{Attribute1}</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12101,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      103
+    ],
+    "Name": "暴伤提升",
+    "Icon": "CriticalDamageBoost",
+    "Desc": "所有英灵暴击伤害<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 9,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵暴击伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 9,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵暴击伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 9,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵暴击伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12102,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      104
+    ],
+    "Name": "技能强化",
+    "Icon": "SkillEnhancement",
+    "Desc": "所有技能基础伤害<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能基础伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能基础伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能基础伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12103,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      101
+    ],
+    "Name": "攻击增幅",
+    "Icon": "AttackBoost",
+    "Desc": "所有英灵攻击力<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击力<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击力<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击力<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12104,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      101
+    ],
+    "Name": "魔法增幅",
+    "Icon": "Magicamplification",
+    "Desc": "所有英灵魔法强度<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 3,
+            "Value": 0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法强度<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 3,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法强度<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 3,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法强度<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12105,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      102
+    ],
+    "Name": "攻速增幅",
+    "Icon": "AttackSpeedIncrease",
+    "Desc": "所有英灵攻击速度<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击速度<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击速度<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵攻击速度<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12106,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      105
+    ],
+    "Name": "物理打击",
+    "Icon": "PhysicalBlow",
+    "Desc": "所有英灵物理穿透<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 0.05,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵物理穿透<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵物理穿透<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵物理穿透<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12107,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      105
+    ],
+    "Name": "魔法打击",
+    "Icon": "MagicalBlow",
+    "Desc": "所有英灵魔法穿透<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 11,
+            "Value": 0.05,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法穿透<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 11,
+            "Value": 0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法穿透<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 11,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有英灵魔法穿透<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12108,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      104
+    ],
+    "Name": "冷却加速",
+    "Icon": "CoolingAcceleration",
+    "Desc": "所有技能的冷却时间<color=#FFFF00>{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -0.02,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能的冷却时间<color=#CC0000>{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -0.05,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能的冷却时间<color=#CC0000>{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "所有技能的冷却时间<color=#CC0000>{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12109,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      106
+    ],
+    "Name": "疗愈强化",
+    "Icon": "TherapeuticEnhancement",
+    "Desc": "英灵每秒恢复<color=#FFFF00>{Attribute1}点</color>生命值",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 30,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 1,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵每秒恢复<color=#CC0000>{Attribute1}点</color>生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 30,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 1,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵每秒恢复<color=#CC0000>{Attribute1}点</color>生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 30,
+            "Value": 3,
+            "ValueType": 1,
+            "EffectParam": 1,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵每秒恢复<color=#CC0000>{Attribute1}点</color>生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 12110,
+    "TakeType": 5,
+    "Quality": 2,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      106
+    ],
+    "Name": "生命恢复",
+    "Icon": "LifeRestoration",
+    "Desc": "英灵立刻恢复<color=#FFFF00>{Attribute1}点</color>生命值",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 1,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵立刻恢复<color=#CC0000>{Attribute1}点</color>生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 1,
+            "Value": 200,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵立刻恢复<color=#CC0000>{Attribute1}点</color>生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 1,
+            "Value": 300,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵立刻恢复<color=#CC0000>{Attribute1}点</color>生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 13101,
+    "TakeType": 5,
+    "Quality": 3,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      101,
+      102
+    ],
+    "Name": "怪物猎人",
+    "Icon": "ForkOfTorment",
+    "Desc": "每击杀5个敌人,就为所有英灵提供<color=#FFFF00>{Attribute1}</color>攻击力,<color=#FFFF00>{Attribute2}</color>魔法强度,<color=#FFFF00>{Attribute3}</color>攻速",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 3,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 4,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "每击杀5个敌人,就为所有英灵提供<color=#CC0000>{Attribute1}</color>攻击力,<color=#CC0000>{Attribute2}</color>魔法强度,<color=#CC0000>{Attribute3}</color>攻速",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000001
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 3,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 4,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "每击杀5个敌人,就为所有英灵提供<color=#CC0000>{Attribute1}</color>攻击力,<color=#CC0000>{Attribute2}</color>魔法强度,<color=#CC0000>{Attribute3}</color>攻速",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000001
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 3,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 4,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "每击杀5个敌人,就为所有英灵提供<color=#CC0000>{Attribute1}</color>攻击力,<color=#CC0000>{Attribute2}</color>魔法强度,<color=#CC0000>{Attribute3}</color>攻速",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000001
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 13102,
+    "TakeType": 5,
+    "Quality": 3,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      103,
+      104
+    ],
+    "Name": "返本归元",
+    "Icon": "ReturnToOrigin",
+    "Desc": "触发暴击时,有<color=#FFFF00>10%</color>概率将已进入冷却的技能时间<color=#FFFF00>-{Attribute1}</color>秒",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 76,
+            "Value": -1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "触发暴击时,有<color=#CC0000>10%</color>概率将已进入冷却的技能时间<color=#CC0000>-{Attribute1}</color>秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000002
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 76,
+            "Value": -2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "触发暴击时,有<color=#CC0000>10%</color>概率将已进入冷却的技能时间<color=#CC0000>-{Attribute1}</color>秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000002
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 76,
+            "Value": -4,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "触发暴击时,有<color=#CC0000>10%</color>概率将已进入冷却的技能时间<color=#CC0000>-{Attribute1}</color>秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000002
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 13103,
+    "TakeType": 5,
+    "Quality": 3,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      102,
+      105
+    ],
+    "Name": "神圣打击",
+    "Icon": "DivineStrike",
+    "Desc": "英灵普通攻击有<color=#FFFF00>10%</color>概率附加<color=#FFFF00>{Attribute1}</color>点真实伤害",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 100,
+            "Value": 200,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>概率附加<color=#CC0000>{Attribute1}</color>点真实伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000003
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 100,
+            "Value": 400,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>概率附加<color=#CC0000>{Attribute1}</color>点真实伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000003
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 100,
+            "Value": 800,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>概率附加<color=#CC0000>{Attribute1}</color>点真实伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000003
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 13104,
+    "TakeType": 5,
+    "Quality": 3,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      104,
+      105
+    ],
+    "Name": "邪恶巫术",
+    "Icon": "EvilWitchcraft",
+    "Desc": "释放技能时,有<color=#FFFF00>50%概率</color>使本次伤害<color=#FFFF00>+{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 101,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "释放技能时,有<color=#CC0000>50%概率</color>使本次伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000004
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 101,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "释放技能时,有<color=#CC0000>50%概率</color>使本次伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000004
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 101,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "释放技能时,有<color=#CC0000>50%概率</color>使本次伤害<color=#CC0000>+{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000004
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 13105,
+    "TakeType": 5,
+    "Quality": 3,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      103,
+      106
+    ],
+    "Name": "生命汲取",
+    "Icon": "LifeDrawsSustenance",
+    "Desc": "触发暴击时,有<color=#FFFF00>{Attribute1}%</color>概率回复100点生命值",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 31,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0.1
+          }
+        ],
+        "Desc": "触发暴击时,有<color=#CC0000>{Attribute1}%</color>概率回复100点生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 31,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0.2
+          }
+        ],
+        "Desc": "触发暴击时,有<color=#CC0000>{Attribute1}%</color>概率回复100点生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 31,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0.4
+          }
+        ],
+        "Desc": "触发暴击时,有<color=#CC0000>{Attribute1}%</color>概率回复100点生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 13106,
+    "TakeType": 5,
+    "Quality": 3,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      102,
+      106
+    ],
+    "Name": "全盛出击",
+    "Icon": "GoAllOutForVictory",
+    "Desc": "英灵满血时,攻击速度+<color=#FFFF00>{Attribute1}%</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵满血时,攻击速度+<color=#CC0000>{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000005
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵满血时,攻击速度+<color=#CC0000>{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000005
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 4,
+            "Value": 4,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵满血时,攻击速度+<color=#CC0000>{Attribute1}%</color>",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000005
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 14101,
+    "TakeType": 5,
+    "Quality": 4,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      102,
+      104
+    ],
+    "Name": "秘法攻击",
+    "Icon": "ArcaneAttack",
+    "Desc": "英灵普通攻击有<color=#FFFF00>10%</color>概率缩短所有技能<color=#FFFF00>{Attribute1}秒</color>冷却时间",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>概率缩短技能<color=#CC0000>{Attribute1}秒</color>冷却时间",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000003
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>概率缩短技能<color=#CC0000>{Attribute1}秒</color>冷却时间",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000003
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 103,
+            "Value": -4,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>概率缩短技能<color=#CC0000>{Attribute1}秒</color>冷却时间",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000003
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 14102,
+    "TakeType": 5,
+    "Quality": 4,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      103,
+      105
+    ],
+    "Name": "神圣裁决",
+    "Icon": "HolyJudgment",
+    "Desc": "英灵在触发暴击时,会无视敌人<color=#FFFF00>{Attribute1}%</color>的护甲",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 14,
+            "Value": 0.1,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵在触发暴击时,会无视敌人<color=#CC0000>{Attribute1}%</color>的护甲",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000007
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 14,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵在触发暴击时,会无视敌人<color=#CC0000>{Attribute1}%</color>的护甲",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000007
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 14,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵在触发暴击时,会无视敌人<color=#CC0000>{Attribute1}%</color>的护甲",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000007
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 14103,
+    "TakeType": 5,
+    "Quality": 4,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      101,
+      102
+    ],
+    "Name": "癫狂姿态",
+    "Icon": "CrazyState",
+    "Desc": "英灵普通攻击有<color=#FFFF00>10%</color>的概率提高自身<color=#FFFF00>{Attribute1}</color>点攻击力",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 20,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>的概率提高自身<color=#CC0000>{Attribute1}</color>点攻击力",
+        "Param1": 10,
+        "Param2": 0,
+        "Condition": [
+          4000008
+        ],
+        "MaxTakeNum": 10
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 40,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>的概率提高自身<color=#CC0000>{Attribute1}</color>点攻击力",
+        "Param1": 10,
+        "Param2": 0,
+        "Condition": [
+          4000008
+        ],
+        "MaxTakeNum": 20
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 60,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵普通攻击有<color=#CC0000>10%</color>的概率提高自身<color=#CC0000>{Attribute1}</color>点攻击力",
+        "Param1": 10,
+        "Param2": 0,
+        "Condition": [
+          4000008
+        ],
+        "MaxTakeNum": 30
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 14104,
+    "TakeType": 5,
+    "Quality": 4,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      101,
+      102
+    ],
+    "Name": "战斗姿态",
+    "Icon": "LifeAbsorb",
+    "Desc": "英灵每拥有<color=#FFFF00>100</color>点攻击力,就会为自身提供<color=#FFFF00>{Attribute1}%</color>暴击伤害",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 9,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵每拥有<color=#CC0000>100</color>点攻击力,就会为自身提供<color=#CC0000>{Attribute1}%</color>暴击伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000006
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 9,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵每拥有<color=#CC0000>100</color>点攻击力,就会为自身提供<color=#CC0000>{Attribute1}%</color>暴击伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000006
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 9,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵每拥有<color=#CC0000>100</color>点攻击力,就会为自身提供<color=#CC0000>{Attribute1}%</color>暴击伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000006
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 14105,
+    "TakeType": 5,
+    "Quality": 4,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      104,
+      106
+    ],
+    "Name": "专注时刻",
+    "Icon": "FocusedWill",
+    "Desc": "释放技能时,有<color=#FFFF00>{Attribute1}%</color>概率恢复该英灵已损所有生命值",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 32,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0.01
+          }
+        ],
+        "Desc": "释放技能时,有<color=#CC0000>{Attribute1}%</color>概率恢复该英灵已损所有生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 32,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0.02
+          }
+        ],
+        "Desc": "释放技能时,有<color=#CC0000>{Attribute1}%</color>概率恢复该英灵已损所有生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 32,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0.04
+          }
+        ],
+        "Desc": "释放技能时,有<color=#CC0000>{Attribute1}%</color>概率恢复该英灵已损所有生命值",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 14106,
+    "TakeType": 5,
+    "Quality": 4,
+    "Category": 0,
+    "Param": 0,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 1,
+    "Schools": [
+      105,
+      106
+    ],
+    "Name": "防御姿态",
+    "Icon": "StrengthenStrike",
+    "Desc": "英灵满血时,增加<color=#FFFF00>{Attribute1}</color>点护甲穿透与魔法穿透",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 500,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 11,
+            "Value": 500,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵满血时,自身<color=#CC0000>{Attribute1}</color>点护甲穿透与魔法穿透",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000005
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 1000,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 11,
+            "Value": 1000,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵满血时,自身<color=#CC0000>{Attribute1}</color>点护甲穿透与魔法穿透",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000005
+        ],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 0,
+        "Attributes": [
+          {
+            "Type": 10,
+            "Value": 2000,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 11,
+            "Value": 2000,
+            "ValueType": 1,
+            "EffectParam": 0,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "英灵满血时,自身<color=#CC0000>{Attribute1}</color>点护甲穿透与魔法穿透",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [
+          4000005
+        ],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11201,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2030001,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2030001
+    ],
+    "Name": "连弩",
+    "Icon": "RepeatingCrossbow",
+    "Desc": "连弩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "连弩基础伤害+40%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 116,
+            "Value": 5,
+            "ValueType": 1,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "连弩连射次数+5",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 116,
+            "Value": 5,
+            "ValueType": 1,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.8,
+            "ValueType": 0,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "连弩基础伤害+80%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 116,
+            "Value": 5,
+            "ValueType": 1,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.8,
+            "ValueType": 0,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 109,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 130,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030001,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "连弩+1穿透数,且穿透后造成100%的伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11202,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2030002,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2030002
+    ],
+    "Name": "万箭齐发",
+    "Icon": "VolleyOfArrows",
+    "Desc": "万箭齐发[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 114,
+            "Value": 3,
+            "ValueType": 1,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "万箭齐发齐射数量+3",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 114,
+            "Value": 3,
+            "ValueType": 1,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.2,
+            "ValueType": 1,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "万箭齐发基础伤害+40%,翎自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 114,
+            "Value": 3,
+            "ValueType": 1,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.8,
+            "ValueType": 0,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.4,
+            "ValueType": 1,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "万箭齐发基础伤害+80%,翎自身攻击力带来的伤害加成+40%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 114,
+            "Value": 3,
+            "ValueType": 1,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.8,
+            "ValueType": 0,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.4,
+            "ValueType": 1,
+            "EffectParam": 2030002,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "万箭齐发附带[灼烧],灼烧每秒造成10点物理伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11203,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2030003,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2030003
+    ],
+    "Name": "风之箭雨",
+    "Icon": "WindArrowRain",
+    "Desc": "风之箭雨[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 112,
+            "Value": 0.2,
+            "ValueType": 0,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风之箭雨范围+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 112,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 107,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风之箭雨范围+40%,持续时间+1秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 112,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 107,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 1,
+            "ValueType": 0,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风之箭雨基础伤害+100%,持续时间+1秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 112,
+            "Value": 0.4,
+            "ValueType": 0,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 107,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 1,
+            "ValueType": 0,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 129,
+            "Value": 1500,
+            "ValueType": 1,
+            "EffectParam": 2030003,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风之箭雨附加[落雷]效果,会对范围内敌人造成当前翎攻击力的真实伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11204,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2030007,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2030007
+    ],
+    "Name": "风暴之灵",
+    "Icon": "StormSpirit",
+    "Desc": "风暴之灵[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴之灵基础伤害+60%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 103,
+            "Value": -5,
+            "ValueType": 1,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴之灵冷却时间-5秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 103,
+            "Value": -5,
+            "ValueType": 1,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 112,
+            "Value": 0.5,
+            "ValueType": 0,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 111,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴之灵范围+50%,翎自身魔法强度带来的伤害加成+100%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 102,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 103,
+            "Value": -5,
+            "ValueType": 1,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 112,
+            "Value": 0.5,
+            "ValueType": 0,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 111,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030007,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴之灵附加翎自身魔法穿透值的增伤效果",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11205,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2030008,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2030008
+    ],
+    "Name": "疾风骤雨",
+    "Icon": "ViolentStorm",
+    "Desc": "疾风骤雨[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 116,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "疾风骤雨连射次数+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 116,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "疾风骤雨基础伤害+50%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 116,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 103,
+            "Value": -10,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "疾风骤雨冷却时间-10秒,翎自身攻击力带来的伤害加成+50%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 116,
+            "Value": 6,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 103,
+            "Value": -10,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030008,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "疾风骤雨连射次数+5",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11206,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2030010,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2030010
+    ],
+    "Name": "风暴穿刺",
+    "Icon": "StormPierce",
+    "Desc": "风暴穿刺[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 107,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴穿刺的[弹射]效果持续时间+2秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 107,
+            "Value": 2,
+            "ValueType": 1,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.5,
+            "ValueType": 0,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴穿刺的基础伤害+50%,翎自身攻击力带来的伤害加成+50%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 107,
+            "Value": 5,
+            "ValueType": 1,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.5,
+            "ValueType": 0,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴穿刺的[弹射]效果持续时间+3秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 107,
+            "Value": 5,
+            "ValueType": 1,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 102,
+            "Value": 0.5,
+            "ValueType": 0,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 110,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030010,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "风暴穿刺附加翎自身物理穿透值的增伤效果",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11207,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2010002,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      400011
+    ],
+    "Name": "风暴游侠",
+    "Icon": "LingAtk",
+    "Desc": "风暴游侠[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2010002,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "翎攻击力+60%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2010002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 114,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 400011,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 115,
+            "Value": 10,
+            "ValueType": 1,
+            "EffectParam": 400011,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "翎普通攻击齐射数量+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2010002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 114,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 400011,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 115,
+            "Value": 10,
+            "ValueType": 1,
+            "EffectParam": 400011,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 2,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 2010002,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "翎攻击力+100",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 2,
+            "Value": 0.6,
+            "ValueType": 0,
+            "EffectParam": 2010002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 114,
+            "Value": 3,
+            "ValueType": 1,
+            "EffectParam": 400011,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 115,
+            "Value": 10,
+            "ValueType": 1,
+            "EffectParam": 400011,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 2,
+            "Value": 100,
+            "ValueType": 1,
+            "EffectParam": 2010002,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 4,
+            "Value": 1,
+            "ValueType": 0,
+            "EffectParam": 2010002,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "翎普通攻击齐射数量+2,且攻击速度+100%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11208,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2030004,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2030004
+    ],
+    "Name": "分裂箭",
+    "Icon": "SplitArrow",
+    "Desc": "分裂箭[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 119,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "分裂箭分裂个数+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 119,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "分裂箭分裂个数+3",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 120,
+            "Value": 0.6,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 119,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "分裂箭造成的伤害+60%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [
+          {
+            "Type": 120,
+            "Value": 0.6,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 119,
+            "Value": 4,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 121,
+            "Value": 1,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          },
+          {
+            "Type": 122,
+            "Value": 0.5,
+            "ValueType": 1,
+            "EffectParam": 2030004,
+            "ProbabilityTrigger": 0
+          }
+        ],
+        "Desc": "附加[再分裂]效果,分裂箭在命中敌人后会继续分裂,伤害为分裂箭的50%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11209,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020001,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020001
+    ],
+    "Name": "天流斩",
+    "Icon": "SkyCurrent",
+    "Desc": "天流斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "天流斩斩击次数+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "天流斩冷却时间-5秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "天流斩斩击次数+3",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11211,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020003,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020003
+    ],
+    "Name": "旋风斩",
+    "Icon": "WhirlwindSlash",
+    "Desc": "旋风斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "旋风斩大小+30%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "旋风斩持续时间+40%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "旋风斩大小+30%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11212,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020004,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020004
+    ],
+    "Name": "重劈斩",
+    "Icon": "PowerSlash",
+    "Desc": "重劈斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "重劈斩额外造成20%真实伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "重劈斩基础伤害提高+60%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "重劈斩附带[眩晕]效果",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11213,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020005,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020005
+    ],
+    "Name": "死神挥砍",
+    "Icon": "ReaperSlash",
+    "Desc": "死神挥砍[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "死神挥砍技能冷却时间-30%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "死神挥砍基础伤害+60%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "死神挥砍附带20%额外魔法伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11217,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020009,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020009
+    ],
+    "Name": "剑气溢流",
+    "Icon": "SwordOverflow",
+    "Desc": "剑气溢流[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "剑气溢流触发时间降低至7秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "剑气溢流会形成剑气,穿过敌人造成30%伤害",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "剑气溢流触发时间降低至5秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "剑气溢流斩击目标提高至2名",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11218,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020010,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020010
+    ],
+    "Name": "拔刀斩",
+    "Icon": "SlashDraw",
+    "Desc": "拔刀斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "拔刀斩冷却时间-3秒",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "拔刀斩攻击次数+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "拔刀斩冷却时间-40%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11219,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020011,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020011
+    ],
+    "Name": "爆炎斩",
+    "Icon": "ExplosiveFlameSlash",
+    "Desc": "爆炎斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "爆炎斩大小+30%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "爆炎斩数量+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "爆炎斩路径+2",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "爆炎斩附带[灼烧]效果",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11220,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020012,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020012
+    ],
+    "Name": "瞬袭斩",
+    "Icon": "InstantAttackSlash",
+    "Desc": "瞬袭斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "瞬袭斩斩击次数+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "瞬袭斩斩击范围+30%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "瞬袭斩斩击次数+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11221,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020013,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020013
+    ],
+    "Name": "圆舞斩",
+    "Icon": "RoundDanceSlash",
+    "Desc": "圆舞斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "圆舞斩斩击次数+1",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "圆舞斩每次斩击会向前发出剑气波",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "圆舞斩剑气波大小+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11222,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2020014,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      2020014
+    ],
+    "Name": "次元斩",
+    "Icon": "DimensionalSlash",
+    "Desc": "次元斩[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚自身攻击力带来的伤害加成+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "次元斩范围+30%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "次元斩持续时间+20%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "次元斩冷却时间-30%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  },
+  {
+    "Id": 11224,
+    "TakeType": 5,
+    "Quality": 1,
+    "Category": 1,
+    "Param": 2010001,
+    "UnlockLv": 1,
+    "IsAdditiveAttr": 0,
+    "Schools": [
+      400010
+    ],
+    "Name": "流浪剑客",
+    "Icon": "XiLanAtk",
+    "Desc": "流浪剑客[群星之力]星级<color=#FFFF00>+1</color>",
+    "StarList": [
+      {
+        "Star": 1,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚基础攻击力+100",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 2,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚基础攻击力+50%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 3,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚基础攻击力+60%",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      },
+      {
+        "Star": 4,
+        "AddStar": 1,
+        "Attributes": [],
+        "Desc": "西岚额外获得50%的力量",
+        "Param1": 0,
+        "Param2": 0,
+        "Condition": [],
+        "MaxTakeNum": 0
+      }
+    ],
+    "ExtraParam": 0
+  }
+]

@@ -1,0 +1,1048 @@
+[
+  {
+    "Id": 10001,
+    "Type": 0,
+    "Name": "每日登录",
+    "Desc": "每日登录1次游戏",
+    "TargetType": 0,
+    "TargetNum": 1,
+    "TargetParam1": 0,
+    "Rewards": [
+      {
+        "Id": 1010011,
+        "Num": 25
+      },
+      {
+        "Id": 1010001,
+        "Num": 1000
+      },
+      {
+        "Id": 1010003,
+        "Num": 30
+      }
+    ]
+  },
+  {
+    "Id": 10002,
+    "Type": 0,
+    "Name": "消耗体力",
+    "Desc": "每日消耗30体力",
+    "TargetType": 5,
+    "TargetNum": 30,
+    "TargetParam1": 1010003,
+    "Rewards": [
+      {
+        "Id": 1010011,
+        "Num": 25
+      },
+      {
+        "Id": 1010001,
+        "Num": 500
+      },
+      {
+        "Id": 1020010,
+        "Num": 5
+      }
+    ]
+  },
+  {
+    "Id": 10003,
+    "Type": 0,
+    "Name": "叠加流派",
+    "Desc": "将任意流派层数叠至满层",
+    "TargetType": 2,
+    "TargetNum": 1,
+    "TargetParam1": 0,
+    "Rewards": [
+      {
+        "Id": 1010011,
+        "Num": 25
+      },
+      {
+        "Id": 1010001,
+        "Num": 500
+      },
+      {
+        "Id": 1020010,
+        "Num": 5
+      },
+      {
+        "Id": 1140003,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 10004,
+    "Type": 0,
+    "Name": "挑战关卡",
+    "Desc": "挑战一次关卡",
+    "TargetType": 3,
+    "TargetNum": 1,
+    "TargetParam1": 0,
+    "Rewards": [
+      {
+        "Id": 1010011,
+        "Num": 25
+      },
+      {
+        "Id": 1010001,
+        "Num": 500
+      },
+      {
+        "Id": 1020010,
+        "Num": 5
+      }
+    ]
+  },
+  {
+    "Id": 11001,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节1所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 1,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11002,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节2所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 2,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11003,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节3所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 3,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11004,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节4所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 4,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11005,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节5所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 5,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11006,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节6所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 6,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11007,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节7所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 7,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11008,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节8所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 8,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11009,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节9所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 9,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11010,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节10所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 10,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11011,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节11所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 11,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11012,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节12所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 12,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11013,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节13所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 13,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11014,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节14所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 14,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11015,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节15所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 15,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11016,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节16所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 16,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11017,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节17所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 17,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11018,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节18所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 18,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11019,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节19所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 19,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11020,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节20所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 20,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11021,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节21所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 21,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11022,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节22所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 22,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11023,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节23所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 23,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11024,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节24所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 24,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11025,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节25所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 25,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11026,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节26所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 26,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11027,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节27所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 27,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11028,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节28所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 28,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11029,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节29所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 29,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11030,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节30所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 30,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11031,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节31所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 31,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11032,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节32所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 32,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11033,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节33所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 33,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11034,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节34所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 34,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11035,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节35所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 35,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11036,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节36所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 36,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11037,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节37所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 37,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11038,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节38所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 38,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11039,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节39所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 39,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11040,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节40所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 40,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11041,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节41所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 41,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11042,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节42所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 42,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11043,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节43所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 43,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11044,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节44所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 44,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11045,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节45所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 45,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11046,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节46所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 46,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11047,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节47所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 47,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11048,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节48所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 48,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11049,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节49所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 49,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  },
+  {
+    "Id": 11050,
+    "Type": 1,
+    "Name": "章节奖励",
+    "Desc": "通过章节50所有难度",
+    "TargetType": 4,
+    "TargetNum": 3,
+    "TargetParam1": 50,
+    "Rewards": [
+      {
+        "Id": 1010001,
+        "Num": 50
+      },
+      {
+        "Id": 1010014,
+        "Num": 1
+      }
+    ]
+  }
+]

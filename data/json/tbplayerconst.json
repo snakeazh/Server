@@ -1,0 +1,278 @@
+[
+  {
+    "MaxStamina": 30,
+    "GuidesStageId": 10001,
+    "StaminaRecoveryTime": 720,
+    "DefaultPopulation": 1,
+    "DefaultSkillCount": 4,
+    "DefaultArcaneCount": 2,
+    "AttackSpeedBase": 500,
+    "InitCards": [
+      {
+        "CardId": 2010002,
+        "Level": 1
+      },
+      {
+        "CardId": 2071001,
+        "Level": 1
+      },
+      {
+        "CardId": 2071002,
+        "Level": 1
+      },
+      {
+        "CardId": 2071003,
+        "Level": 1
+      },
+      {
+        "CardId": 2071004,
+        "Level": 1
+      },
+      {
+        "CardId": 2071005,
+        "Level": 1
+      },
+      {
+        "CardId": 2071006,
+        "Level": 1
+      },
+      {
+        "CardId": 2071007,
+        "Level": 1
+      },
+      {
+        "CardId": 2071008,
+        "Level": 1
+      },
+      {
+        "CardId": 2071009,
+        "Level": 1
+      },
+      {
+        "CardId": 2071010,
+        "Level": 1
+      },
+      {
+        "CardId": 2071011,
+        "Level": 1
+      },
+      {
+        "CardId": 2071012,
+        "Level": 1
+      },
+      {
+        "CardId": 2071013,
+        "Level": 1
+      },
+      {
+        "CardId": 2071014,
+        "Level": 1
+      },
+      {
+        "CardId": 2071015,
+        "Level": 1
+      },
+      {
+        "CardId": 2071016,
+        "Level": 1
+      },
+      {
+        "CardId": 2071017,
+        "Level": 1
+      },
+      {
+        "CardId": 2071018,
+        "Level": 1
+      },
+      {
+        "CardId": 2071019,
+        "Level": 1
+      }
+    ],
+    "InitItems": [
+      {
+        "Id": 1010001,
+        "Num": 5000
+      },
+      {
+        "Id": 1010005,
+        "Num": 10000
+      },
+      {
+        "Id": 1170005,
+        "Num": 1
+      },
+      {
+        "Id": 1170011,
+        "Num": 1
+      },
+      {
+        "Id": 1170026,
+        "Num": 1
+      },
+      {
+        "Id": 1170030,
+        "Num": 1
+      },
+      {
+        "Id": 1170007,
+        "Num": 1
+      },
+      {
+        "Id": 1170017,
+        "Num": 1
+      },
+      {
+        "Id": 1170028,
+        "Num": 1
+      },
+      {
+        "Id": 1170032,
+        "Num": 1
+      },
+      {
+        "Id": 1170037,
+        "Num": 1
+      },
+      {
+        "Id": 1070201,
+        "Num": 15
+      },
+      {
+        "Id": 1150001,
+        "Num": 1
+      },
+      {
+        "Id": 1020001,
+        "Num": 5
+      },
+      {
+        "Id": 1190002,
+        "Num": 1
+      },
+      {
+        "Id": 1020012,
+        "Num": 5
+      },
+      {
+        "Id": 1020015,
+        "Num": 3
+      },
+      {
+        "Id": 1020011,
+        "Num": 1
+      }
+    ],
+    "InitChapterIds": [
+      1
+    ],
+    "InitManFigures": [
+      1005,
+      1011,
+      1026,
+      1030,
+      1037
+    ],
+    "InitGirlFigures": [
+      1007,
+      1017,
+      1028,
+      1032,
+      1037
+    ],
+    "InitSoldierEquips": [],
+    "GuidesTeams": [
+      {
+        "CardId": 2010001,
+        "Level": 100
+      },
+      {
+        "CardId": 2010002,
+        "Level": 100
+      },
+      {
+        "CardId": 2010003,
+        "Level": 100
+      },
+      {
+        "CardId": 2010005,
+        "Level": 100
+      },
+      {
+        "CardId": 2040001,
+        "Level": 25
+      },
+      {
+        "CardId": 2040007,
+        "Level": 25
+      },
+      {
+        "CardId": 2030003,
+        "Level": 25
+      },
+      {
+        "CardId": 2020001,
+        "Level": 25
+      },
+      {
+        "CardId": 2020014,
+        "Level": 25
+      },
+      {
+        "CardId": 2060004,
+        "Level": 25
+      },
+      {
+        "CardId": 2074040,
+        "Level": 10
+      },
+      {
+        "CardId": 2074041,
+        "Level": 10
+      },
+      {
+        "CardId": 2074027,
+        "Level": 10
+      },
+      {
+        "CardId": 2074020,
+        "Level": 10
+      }
+    ],
+    "PlayerFigureTypeList": [
+      {
+        "Type": 1,
+        "Name": "衣服"
+      },
+      {
+        "Type": 2,
+        "Name": "面饰"
+      },
+      {
+        "Type": 3,
+        "Name": "发型"
+      },
+      {
+        "Type": 0,
+        "Name": "翅膀"
+      },
+      {
+        "Type": 4,
+        "Name": "帽子"
+      },
+      {
+        "Type": 5,
+        "Name": "鞋子"
+      },
+      {
+        "Type": 6,
+        "Name": "裤子"
+      },
+      {
+        "Type": 7,
+        "Name": "武器"
+      }
+    ],
+    "ModuleFunctionUnlockTip": "玩家等级到达[UserLv]解锁功能!"
+  }
+]

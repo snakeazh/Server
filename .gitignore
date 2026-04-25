@@ -1,0 +1,115 @@
+# =========================
+# Visual Studio / .NET
+# =========================
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio working folder
+.vs/
+
+## Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+x64/
+x86/
+[Aa]ny [Cc]pu/
+[Aa]rm/
+[Aa]rm64/
+
+## .NET artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.Build.CppClean.log
+
+## NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+**/packages/
+**/packages.lock.json
+**/project.assets.json
+**/project.nuget.cache
+**/*.nuget.dgspec.json
+**/*.nuget.g.props
+**/*.nuget.g.targets
+
+## MSBuild / generated
+*.GeneratedMSBuildEditorConfig.editorconfig
+*.AssemblyInfo.cs
+*.csproj.FileListAbsolute.txt
+*.csproj.CoreCompileInputs.cache
+*.genruntimeconfig.cache
+
+## Test results
+TestResults/
+**/*.trx
+**/*.coverage
+**/*.coveragexml
+
+## Publish / packaging
+**/publish/
+**/app.publish/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+## ASP.NET / secrets
+secrets.json
+appsettings.*.json.user
+**/Properties/launchSettings.json
+
+## Tooling caches
+.idea/
+.vscode/
+.fleet/
+.ionide/
+
+## Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+## Logs / dumps
+logs/
+**/logs/
+*.dmp
+*.dump
+*.stackdump
+
+## OS / editor noise
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.tmp
+*.bak
+
+## Docker
+**/.docker/
+
+## Local workspace files
+*.code-workspace
+
+# =========================
+# Project-specific
+# =========================
+
+# Luban generated output (keep directory marker)
+**/luban_json/**
+!**/luban_json/.keep
+

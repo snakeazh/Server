@@ -1,0 +1,436 @@
+[
+  {
+    "Id": 10000001,
+    "Name": "英灵技能碎片",
+    "Type": 0,
+    "ShowItemId": 1010006,
+    "RewardGroupList": [
+      {
+        "ItemId": 1070201,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070202,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070203,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070204,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070207,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070208,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070210,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Id": 10000002,
+    "Name": "英灵技能碎片",
+    "Type": 0,
+    "ShowItemId": 1010006,
+    "RewardGroupList": [
+      {
+        "ItemId": 1070201,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070202,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070203,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070204,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070207,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070208,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070210,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070101,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070103,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070104,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070105,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070110,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070111,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070112,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070113,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070114,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Id": 10000003,
+    "Name": "英灵技能碎片",
+    "Type": 0,
+    "ShowItemId": 1010006,
+    "RewardGroupList": [
+      {
+        "ItemId": 1070201,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070202,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070203,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070204,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070207,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070208,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070210,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070101,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070103,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070104,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070105,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070110,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070111,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070112,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070113,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070114,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Id": 10000004,
+    "Name": "英灵技能碎片",
+    "Type": 0,
+    "ShowItemId": 1010006,
+    "RewardGroupList": [
+      {
+        "ItemId": 1070201,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070202,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070203,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070204,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070207,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070208,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070210,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070101,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070103,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070104,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070105,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070110,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070111,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070112,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070113,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070114,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Id": 10010001,
+    "Name": "随机普通品质装备",
+    "Type": 0,
+    "ShowItemId": 1010006,
+    "RewardGroupList": [
+      {
+        "ItemId": 1150001,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1150002,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1150003,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1150004,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1150005,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1150006,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Id": 10010002,
+    "Name": "随机稀有品质装备",
+    "Type": 0,
+    "ShowItemId": 1010006,
+    "RewardGroupList": [
+      {
+        "ItemId": 1151001,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1151002,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1151003,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1151004,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1151005,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1151006,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Id": 10020001,
+    "Name": "史诗经验丸",
+    "Type": 0,
+    "ShowItemId": 1010010,
+    "RewardGroupList": [
+      {
+        "ItemId": 1010010,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  },
+  {
+    "Id": 10050002,
+    "Name": "随机翎6技能碎片",
+    "Type": 0,
+    "ShowItemId": 1010006,
+    "RewardGroupList": [
+      {
+        "ItemId": 1070201,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070202,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070203,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070207,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070208,
+        "ItemNum": 1,
+        "Weight": 1
+      },
+      {
+        "ItemId": 1070210,
+        "ItemNum": 1,
+        "Weight": 1
+      }
+    ]
+  }
+]

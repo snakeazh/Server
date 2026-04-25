@@ -1,0 +1,1728 @@
+[
+  {
+    "Id": 2010002,
+    "Type": 5,
+    "BringCount": 1,
+    "Name": "风暴游侠",
+    "Desc": "翎并非生于寻常国度,而是卡德大陆中心地带一片古老而生机盎然的青雾林地。她是森林意志的宠儿,血脉中流淌着自然的韵律。自孩童时代,她便能与参天古树低语,感知藤蔓的缠绕,更能精准捕捉每一缕风的轨迹与私语。这天赋造就了她超凡入圣的箭术——她的箭矢并非单纯射出,而是由风引导,被森林祝福,能洞穿最细微的破绽,在密林与旷野中划出致命的弧光。作为森林的具象化守护者,翎深刻理解混沌瘴气对自然的侵蚀之痛。当黑暗生物践踏她的家园,当古神的阴影威胁着万物的平衡,她响应了英灵的召唤。她的卡牌之力,正是将这份与自然的深刻链接具现化,不仅能召唤森林精魄协同作战,更能汲取草木生机,使她的箭矢附带上自然伟力,为守护生命之源而战。",
+    "Icon": "LingPainting",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070201,
+        "Num": 1
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2010001,
+    "Type": 5,
+    "BringCount": 1,
+    "Name": "流浪剑客",
+    "Desc": "西岚曾是卡德纪元第二周期,拱卫着关键原初圣碑的王国圣骑士团领袖。他并非天赋异禀的魔法奇才,其力量源于钢铁般的意志、千锤百炼的体魄以及对守护誓言的绝对忠诚。在他手中的剑并非凡铁,能让剑身铭刻着古老的守护符文,挥动时能撕裂混沌的迷雾；而那面与他意志融为一体的巨盾“黎明壁垒”,则象征着永不陷落的防线,曾无数次在惨烈的国家战争中为身后的平民与同袍抵挡灭顶之灾。他亲眼目睹卡牌力量被扭曲为战争兵器,圣碑在仇恨与绝望滋生的混沌瘴气中崩坏腐蚀。在圣碑最终崩毁的绝望时刻,西岚以自身灵魂为祭,将毕生守护的信念与力量灌注于卡牌之中,化身为英灵。他降临战场,如山岳般屹立,巨剑斩断黑暗爪牙,巨盾守护摇摇欲坠的希望之光,誓要为卡德大陆开辟出真正的黎明。",
+    "Icon": "XiLanPainting",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070201,
+        "Num": 1
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2010003,
+    "Type": 5,
+    "BringCount": 1,
+    "Name": "幽邃法师",
+    "Desc": "露嘉的来历如同笼罩在薄雾中的星辰,无人知晓她确切的出身与年代。她仿佛是行走于时间长河之外的观察者,其存在本身便是一个谜团。她掌握的知识远超当世,根源直指失落纪元的星辰秘法与虚空暗影之力。她的魔力并非狂暴的洪流,而是精妙、古老而充满未知危险的织网。指尖轻点,能召唤璀璨的星穹碎片轰击敌人,或编织出吞噬光线的虚空裂隙；低吟的咒文既可唤醒治愈的星光,也能撕裂现实的帷幕,召唤出不可名状的虚影。露嘉追寻着宇宙间最本源的真理,探索着卡牌力量更深层的奥秘,甚至包括古神格罗萨姆的本质。她加入对抗混沌与古神的行列,并非全然出于悲悯,更多是意识到这场灾难是理解世界终极规则的关键节点。她的力量诡谲莫测,知识即是武器,每一次施法都伴随着对力量边界的探索与对未知代价的权衡。",
+    "Icon": "LuJiaPainting",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070201,
+        "Num": 1
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2010005,
+    "Type": 5,
+    "BringCount": 1,
+    "Name": "月痕圣女",
+    "Desc": "伊莱娅曾是月神殿的最高权贵,但因不忍目睹战争中生命的消逝,她触碰圣典,将神圣的月光与静谧的暗影之力融为一体。如今,她被月神殿视为异端,却依然依循自己的誓言,为所有需要帮助的生命提供庇护与治疗",
+    "Icon": "YiLaiYaPainting",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070201,
+        "Num": 1
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2020001,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "天流斩",
+    "Desc": "西岚领悟天流奥义,对范围内所有敌人连续造成3次斩击,每次斩击造成（320+30%自身攻击力）物理伤害,冷却时间32秒",
+    "Icon": "SkyCurrent",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070101,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2020003,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "旋风斩",
+    "Desc": "西岚形成一道剑风,持续3秒,并对沿途经过的所有敌人每次造成(50+5%自身攻击力)物理伤害,冷却时间30秒",
+    "Icon": "WhirlwindSlash",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070103,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2020004,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "重劈斩",
+    "Desc": "西岚向下挥砍,对直线上的所有敌人造成(240+50%自身攻击力)物理伤害,冷却时间22秒",
+    "Icon": "PowerSlash",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070104,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 10
+  },
+  {
+    "Id": 2020005,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "死神挥砍",
+    "Desc": "西岚[觉醒技],释放后对范围内敌人进行2次攻击,首次会将敌人强行拉到近点,随后造成(3000+100%自身攻击力)物理伤害",
+    "Icon": "ReaperSlash",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070105,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 51
+  },
+  {
+    "Id": 2020010,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "拔刀斩",
+    "Desc": "西岚快速拔刀瞬斩,对沿途的所有敌人造成（280+75%自身攻击力）物理伤害",
+    "Icon": "SlashDraw",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070110,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2020011,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "爆炎斩",
+    "Desc": "西岚将火焰之息注入剑中,向前方范围进行上挑攻击,发射火焰剑气波,对沿途命中的敌人造成（500+30%攻击力）物理伤害",
+    "Icon": "ExplosiveFlameSlash",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070111,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2020012,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "瞬袭斩",
+    "Desc": "西岚进行5次瞬移斩击,每次斩击对沿途所有敌人造成（50+100%自身攻击力）物理伤害",
+    "Icon": "InstantAttackSlash",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070112,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 20
+  },
+  {
+    "Id": 2020013,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "圆舞斩",
+    "Desc": "西岚连续向前方进行快速斩击,每次斩击造成（50+30%攻击力）物理伤害",
+    "Icon": "RoundDanceSlash",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070113,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 25
+  },
+  {
+    "Id": 2020014,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "次元斩",
+    "Desc": "西岚进行十字斩击,并造成次元划痕,对命中的所有敌人每次造成（25+20%攻击力）物理伤害",
+    "Icon": "DimensionalSlash",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070114,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 30
+  },
+  {
+    "Id": 2030001,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "连弩",
+    "Desc": "翎强化长弓,下次攻击会连续射出5轮箭矢,每支箭矢造成（10+100%自身攻击力）的物理伤害,冷却时间18秒",
+    "Icon": "RepeatingCrossbow",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070201,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2030002,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "万箭齐发",
+    "Desc": "翎强化弩箭,向前方范围射出5只可以无限穿透的箭矢,每只造成（350+20%自身攻击力）物理伤害,冷却时间25秒",
+    "Icon": "VolleyOfArrows",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070202,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2030003,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "风之箭雨",
+    "Desc": "翎召唤箭雨,在3秒内连续多支箭矢从天而降,每只箭矢造成（20+15%自身攻击力）物理伤害,冷却时间60秒",
+    "Icon": "WindArrowRain",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070203,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 10
+  },
+  {
+    "Id": 2030004,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "分裂箭",
+    "Desc": "翎的普通攻击在命中敌人后会继续分裂,分裂后的箭矢造成（20%自身攻击力）物理伤害",
+    "Icon": "SplitArrow",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070204,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2030007,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "风暴之灵",
+    "Desc": "翎会射出风暴灵体,随后灵体爆炸对范围内所有敌人造成1次（150+100%自身魔法强度）魔法伤害,冷却时间12秒",
+    "Icon": "StormSpirit",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070207,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2030010,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "风暴穿刺",
+    "Desc": "翎将箭矢化作风暴,向指定方向进行蓄力发射,可无限穿透,对经过的每一个敌人都造成（600+20%自身攻击力）物理伤害,冷却时间55秒",
+    "Icon": "StormPierce",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070210,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 20
+  },
+  {
+    "Id": 2030008,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "疾风骤雨",
+    "Desc": "翎[觉醒技],翎连续射出5次[万箭齐发]且有5只箭矢,但无法穿透,每只箭矢造成（500+50%自身攻击力）物理伤害,冷却时间80秒",
+    "Icon": "ViolentStorm",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070208,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 51
+  },
+  {
+    "Id": 2040001,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "暗影法阵",
+    "Desc": "露嘉的会在场地上召唤持续5秒的暗影法阵,暗影法阵每秒造成敌人3%最大生命值的魔法伤害",
+    "Icon": "ShadowArray",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070301,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2040002,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "魔法射线",
+    "Desc": "露嘉会射出一道持续5秒的魔法射线,能够无限穿透并对命中的敌人每秒造成（150+75%法术强度）魔法伤害",
+    "Icon": "MagicRay",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070302,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2040003,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "暗黑法球",
+    "Desc": "露嘉会利用魔法召唤一个随机穿梭的暗黑法球（持续10秒）,法球碰到场景边缘会进行反弹,每经过一个敌人,就会对该敌人造成1次（120+80%法术强度）魔法伤害",
+    "Icon": "DiabloBall",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070303,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2040004,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "幽邃之墙",
+    "Desc": "露嘉生成一个持续5秒的墙体,所有穿过他的敌人均会1次魔法伤害且受到25%的魔法抗性削弱,持续5秒",
+    "Icon": "TranquilityWall",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070304,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2040005,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "暗夜彗星",
+    "Desc": "露嘉在场上生成3个小型彗星,砸向地面,对砸到的所有敌人造成魔法伤害",
+    "Icon": "DarkNightComet",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070305,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 10
+  },
+  {
+    "Id": 2040007,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "魔法震荡",
+    "Desc": "露嘉在指定区域上空产生法阵,对范围内所有敌人进行3次魔法震荡,造成3次魔法伤害",
+    "Icon": "MagicShock",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070307,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 15
+  },
+  {
+    "Id": 2040008,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "魔影轰杀",
+    "Desc": "露嘉用武器向脚下注入法力,随后对前方区域进行2次魔法轰炸,对敌人造成2次魔法伤害",
+    "Icon": "ShadowAssassination",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070308,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 30
+  },
+  {
+    "Id": 2060001,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "抚痕灵愈",
+    "Desc": "伊莱娅会对场上所有英灵进行治疗,恢复(20+30%自身魔法强度)生命值,冷却时间45秒",
+    "Icon": "Healing",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070501,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2060002,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "慰灵圣咏",
+    "Desc": "伊莱娅咏唱后对场上所有英灵施加持续5秒的增益效果,提高(100+)攻击速度、20%攻击力、20%魔法强度,冷却时间30秒",
+    "Icon": "Singing",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070502,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2060003,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "月影庇护",
+    "Desc": "伊莱娅对场上所有友军生成1层月影护盾,能够抵挡来自敌人的1次攻击,该护盾可以叠加,冷却时间:50秒",
+    "Icon": "ShadowShield",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070503,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2060004,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "圣光坠落",
+    "Desc": "伊莱娅释放持续5秒的圣光,对范围的敌人造成(100+30%自身魔法强度)魔法伤害,并使敌人移动速度-20%,且此区域内敌人无法进行攻击,冷却时间:60秒",
+    "Icon": "HolyLightFall",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070504,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 10
+  },
+  {
+    "Id": 2060005,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "月神诅咒",
+    "Desc": "释放后范围内的所有敌人护甲、魔法抗性-20%,且每秒受到(150+35%自身魔法强度)魔法伤害,冷却时间:60秒",
+    "Icon": "MoonGodCurse",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070505,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 15
+  },
+  {
+    "Id": 2060006,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "祈祷",
+    "Desc": "伊莱娅在每一波次都会随机强化场上的一名英灵,使其暴击率+5%、攻击速度+10%",
+    "Icon": "Praying",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070506,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2060007,
+    "Type": 0,
+    "BringCount": 1,
+    "Name": "能量倾注",
+    "Desc": "伊莱娅[觉醒技],释放后会对场上所有英灵施加持续5秒[祝福]效果,该效果持续期间,卡组内所有技能伤害+30%,并且场上所有敌人每秒都受到(300+30%自身魔法强度)魔法伤害,冷却时间:60秒",
+    "Icon": "EnergyPouring",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1070507,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 51
+  },
+  {
+    "Id": 2071001,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "攻击速度",
+    "Desc": "上阵英灵攻击速度+50",
+    "Icon": "AttackSpeedEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091001,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071002,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "闪避值",
+    "Desc": "上阵英灵闪避值+10",
+    "Icon": "DodgeEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091002,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071003,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "攻击力",
+    "Desc": "上阵英灵攻击力+10",
+    "Icon": "AttackEnhancementStandard",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091003,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071004,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "魔法强度",
+    "Desc": "上阵英灵魔法强度+15",
+    "Icon": "MagicEnhancementStandard",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091004,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071005,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "物理穿透",
+    "Desc": "上阵英灵+20护甲穿透",
+    "Icon": "PhysicalPenetrationCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091005,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071006,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "魔法穿透",
+    "Desc": "上阵英灵+20魔法穿透",
+    "Icon": "MagicPenetrationCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091006,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071007,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "暴击率",
+    "Desc": "上阵英灵暴击率+3%",
+    "Icon": "CriticalStrikeEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091007,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071008,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "暴击伤害",
+    "Desc": "上阵英灵暴击伤害+50%",
+    "Icon": "CriticalDamageEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091008,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071009,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "最大生命",
+    "Desc": "上阵英灵最大生命值+100",
+    "Icon": "LifeEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091009,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071010,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "物理抗性",
+    "Desc": "上阵英灵护甲值+10",
+    "Icon": "ArmourEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091010,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071011,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "魔法抗性",
+    "Desc": "上阵英灵魔抗值+10",
+    "Icon": "MagicResistanceEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091011,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071012,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "攻击距离",
+    "Desc": "上阵英灵攻击距离+10",
+    "Icon": "RangeEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091012,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071013,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "技能伤害",
+    "Desc": "上阵技能基础伤害+50",
+    "Icon": "SkillEnhancementStandard",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091013,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071014,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "冷却时间",
+    "Desc": "上阵技能冷却时间-0.5秒",
+    "Icon": "QuenchingHardeningIStandard",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091014,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071015,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "冷却时间",
+    "Desc": "上阵技能冷却时间-1%",
+    "Icon": "QuenchingandTemperingIIStandard",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091015,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071016,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "力量",
+    "Desc": "上阵英灵力量+10",
+    "Icon": "PowerEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091016,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071017,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "智力",
+    "Desc": "上阵英灵智力+10",
+    "Icon": "IntelligenceEnhancementStandard",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091017,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071018,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "敏捷",
+    "Desc": "上阵英灵敏捷+10",
+    "Icon": "AgilityEnhancementCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091018,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2071019,
+    "Type": 2,
+    "BringCount": 6,
+    "Name": "攻击射速",
+    "Desc": "上阵英灵普通攻击射速+50",
+    "Icon": "FireRateAugmentationCommon",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1091019,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2072020,
+    "Type": 2,
+    "BringCount": 3,
+    "Name": "疗愈攻击",
+    "Desc": "英灵在释放技能时有15%概率恢复自身10点生命值",
+    "Icon": "HealingAttack",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1092020,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2072023,
+    "Type": 2,
+    "BringCount": 3,
+    "Name": "秘法能量",
+    "Desc": "技能基础伤害+100%,但冷却时间+10秒",
+    "Icon": "ArcaneEnergy",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1092023,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2072024,
+    "Type": 2,
+    "BringCount": 3,
+    "Name": "冰寒路径",
+    "Desc": "造成的[减速]效果可使敌人的移动速度额外降低20%",
+    "Icon": "PathofIcyCold",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1092024,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2072028,
+    "Type": 2,
+    "BringCount": 3,
+    "Name": "从刃",
+    "Desc": "英灵每第4次攻击会受到强化,额外造成400点魔法伤害",
+    "Icon": "FromTheBlade",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1092028,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2073020,
+    "Type": 2,
+    "BringCount": 2,
+    "Name": "残暴祝福",
+    "Desc": "英灵获得75点攻击力、魔法强度、护甲穿透、魔法穿透",
+    "Icon": "BrutalBlessing",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1093020,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2073021,
+    "Type": 2,
+    "BringCount": 2,
+    "Name": "命运财宝",
+    "Desc": "击杀敌人时,有20%概率获得2个战斗货币",
+    "Icon": "TreasureOfDestiny",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1093021,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2073022,
+    "Type": 2,
+    "BringCount": 2,
+    "Name": "精确瞄准",
+    "Desc": "英灵攻击距离+600,但攻击速度-30%",
+    "Icon": "PrecisionTargeting",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1093022,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2073023,
+    "Type": 2,
+    "BringCount": 2,
+    "Name": "命悬一线",
+    "Desc": "英灵生命值低于20%时,攻击力、魔法强度+300%",
+    "Icon": "HangingByAThread",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1093023,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2073024,
+    "Type": 2,
+    "BringCount": 2,
+    "Name": "冒险举动",
+    "Desc": "英灵技能伤害+100%,但最大生命值-50%",
+    "Icon": "RecklessAct",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1093024,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2073025,
+    "Type": 2,
+    "BringCount": 2,
+    "Name": "茁壮成长",
+    "Desc": "英灵在一波敌人中未受到任何伤害,则下一波次三维+15%",
+    "Icon": "ThriveVigorously",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1093025,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2073035,
+    "Type": 2,
+    "BringCount": 2,
+    "Name": "暴击觉醒",
+    "Desc": "当英灵连续触发3次暴击后,下次普通攻击附加自身攻击力200%的真实伤害",
+    "Icon": "Assassin",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1093035,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074020,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "狂乱祝福",
+    "Desc": "上阵英灵三维获得大幅提升,但会延长技能冷却时间",
+    "Icon": "MadnessBlessing",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094020,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074024,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "圣光侵蚀",
+    "Desc": "英灵最大生命值+200%,但无法回复血量",
+    "Icon": "CorrosiveHolyLight",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094024,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074025,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "物理法师",
+    "Desc": "获得自身50%攻击力的魔法强度",
+    "Icon": "PhysicalMage",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094025,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074026,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "魔法战士",
+    "Desc": "获得自身50%魔法强度的攻击力",
+    "Icon": "MagicalWarrior",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094026,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074027,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "无我之境",
+    "Desc": "所有技能伤害+30%,技能冷却时间-10%",
+    "Icon": "TheRealmOfNoSelf",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094027,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074028,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "孤身奋战",
+    "Desc": "上阵英灵数量为1时,该英灵+100%暴击率、100%暴击伤害",
+    "Icon": "FightingAlone",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094028,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074040,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "突破天际",
+    "Desc": "技能可以暴击,并提供额外20%的暴击伤害",
+    "Icon": "BreakThroughTheSky",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094040,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074041,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "暴虐",
+    "Desc": "技能暴击时,有40%的概率使该技能冷却时间重置",
+    "Icon": "Tyrannical",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094041,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074042,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "力量唤醒",
+    "Desc": "初始自带1层力量流,且为所有英灵额外提供30%攻击力、魔法强度",
+    "Icon": "PowerSchool",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094042,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074043,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "攻速唤醒",
+    "Desc": "初始自带1层速度流,且为所有英灵额外提供30%攻击速度",
+    "Icon": "AttackSpeedSchool",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094043,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074044,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "暴击唤醒",
+    "Desc": "初始自带1层暴击流,且为所有英灵额外提供10%暴击率",
+    "Icon": "CriticalSchool",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094044,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074045,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "秘术唤醒",
+    "Desc": "初始自带1层秘术流,且为所有技能额外提供50%基础伤害",
+    "Icon": "SkillSchool",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094045,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074046,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "直伤唤醒",
+    "Desc": "初始自带1层直伤流,且为所有英灵额外提供100点物理穿透、魔法穿透",
+    "Icon": "AomorSchool",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094046,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074047,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "生命唤醒",
+    "Desc": "初始自带1层生命流,且为所有英灵额外提供2%最大生命值",
+    "Icon": "TankSchool",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094047,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2074048,
+    "Type": 2,
+    "BringCount": 1,
+    "Name": "一人成军",
+    "Desc": "上阵一个英灵则激活特殊流派[一人成军],该效果每30秒生成英灵的镜像,会复制本体行为并造成10%的伤害,最多同时存在4个镜像",
+    "Icon": "OneMan",
+    "State": 0,
+    "ConvertFragment": [
+      {
+        "Id": 1094048,
+        "Num": 50
+      }
+    ],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2110001,
+    "Type": 3,
+    "BringCount": 1,
+    "Name": "雷霆领域",
+    "Desc": "场地被雷雾环绕,每秒会自动生成1道范围落雷随机攻击任意敌人",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2110002,
+    "Type": 3,
+    "BringCount": 1,
+    "Name": "重击斩",
+    "Desc": "场地被雷雾环绕,每秒会自动生成1道范围落雷随机攻击任意敌人",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2110003,
+    "Type": 3,
+    "BringCount": 1,
+    "Name": "破军一击",
+    "Desc": "场地被雷雾环绕,每秒会自动生成1道范围落雷随机攻击任意敌人",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2110004,
+    "Type": 3,
+    "BringCount": 1,
+    "Name": "风舞疾袭",
+    "Desc": "场地被雷雾环绕,每秒会自动生成1道范围落雷随机攻击任意敌人",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2110005,
+    "Type": 3,
+    "BringCount": 1,
+    "Name": "秘法彗星",
+    "Desc": "场地被雷雾环绕,每秒会自动生成1道范围落雷随机攻击任意敌人",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2110006,
+    "Type": 3,
+    "BringCount": 1,
+    "Name": "测试全屏伤害",
+    "Desc": "场地被雷雾环绕,每秒会自动生成1道范围落雷随机攻击任意敌人",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2110007,
+    "Type": 4,
+    "BringCount": 1,
+    "Name": "能量迸发",
+    "Desc": "场地被雷雾环绕,每秒会自动生成1道范围落雷随机攻击任意敌人",
+    "Icon": "LifeEnhancementLegend",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080001,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "岩石巨人",
+    "Desc": "被暗影巫术影响的岩石,化为人形,具有攻击性",
+    "Icon": "RockGiant",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080002,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "火焰巨人",
+    "Desc": "拱地突进,看似可爱的外表,实则耐打且具有一定攻击性",
+    "Icon": "FireGiant",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080003,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "哥布林",
+    "Desc": "来自密林深处的哥布林部落,受战争影响,成为具有攻击性的怪物,身材矮小,行动敏捷",
+    "Icon": "Goblin",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080004,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "青苔巨人",
+    "Desc": "原为苔原森林的青苔石,化为人形,外表光滑",
+    "Icon": "GreenGiant",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080006,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "青苔巨人",
+    "Desc": "原为苔原森林的青苔石,化为人形,外表光滑",
+    "Icon": "GreenGiant",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080007,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "野猪骑士",
+    "Desc": "皮糙肉厚,低吼威慑,比普通的猪明显强许多",
+    "Icon": "HogRider",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080008,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "骷髅兵",
+    "Desc": "头戴盔甲,手持武器,极具攻击性",
+    "Icon": "SkeletonSoldier",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080009,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "小恶魔",
+    "Desc": "卡德大陆原初战争之后诞生的混沌怪物,手持武器,各方面相对均衡",
+    "Icon": "Koakuma",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080010,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "兔子矿工",
+    "Desc": "被混沌魔法蛊惑之后兔子矿工,耐力较强",
+    "Icon": "RabbitMiner",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080011,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "粘稠史莱姆",
+    "Desc": "身上黏黏的,似乎是喜欢吃糖导致",
+    "Icon": "Slime",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2080012,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "灵魂草人",
+    "Desc": "受原初战争影响的稻草人,现在具有攻击性",
+    "Icon": "SoulScarecrow",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090001,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "蘑菇巨人",
+    "Desc": "变异的蘑菇先生,失去理智,具有相对高额的生命值和攻击力",
+    "Icon": "Mushroom",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090002,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "雪人",
+    "Desc": "喜欢滚雪球,据说是大猩猩",
+    "Icon": "MehTeh",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090005,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "哥布林骑士",
+    "Desc": "哥布林部落中擅长战斗的骑士",
+    "Icon": "GoblinTakesTheStick",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090006,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "暗夜幼龙",
+    "Desc": "古龙族的后代,现在还是个幼体",
+    "Icon": "DarknightYoungDragon_blue",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090007,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "史莱姆",
+    "Desc": "身上黏黏的,似乎是喜欢吃糖导致",
+    "Icon": "Slime",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090008,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "粘稠史莱姆",
+    "Desc": "身上黏黏的,似乎是喜欢吃糖导致",
+    "Icon": "Slime",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090009,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "兔",
+    "Desc": "卡德大陆常见的野兔,喜欢吃胡萝卜,但容易受惊,挨打后会降低自身移动速度",
+    "Icon": "Rabbit",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090010,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "灵魂草人",
+    "Desc": "受原初战争影响的稻草人,现在具有攻击性",
+    "Icon": "SoulScarecrow",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090011,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "猪",
+    "Desc": "拱地突进,看似可爱的外表,实则耐打且具有一定攻击性。",
+    "Icon": "DomesticPig",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090012,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "野猪",
+    "Desc": "低吼威慑,比家猪明显强许多。",
+    "Icon": "WildBoar",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090013,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "兔子矿工",
+    "Desc": "被混沌魔法蛊惑之后兔子矿工,耐力较强",
+    "Icon": "RabbitMiner",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2090014,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "小恶魔",
+    "Desc": "卡德大陆原初战争之后诞生的混沌怪物,手持武器,各方面相对均衡",
+    "Icon": "Koakuma",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2100001,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "巨型石兽",
+    "Desc": "全身由岩石组成,皮糙肉厚,难以对其造成致命伤害,无法受到控制效果",
+    "Icon": "GianticStoneBeasts",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2100002,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "冰封领主",
+    "Desc": "生活在寒冷的北极,对冻结效果免疫,且会对敌人造成冻伤效果",
+    "Icon": "FrozenLord",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2100003,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "巨型乌龟",
+    "Desc": "一个非常大的乌龟,长年生活在被污染的水域中导致变异,有概率使弹道无法穿透",
+    "Icon": "GiantTurtle",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2100004,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "混沌龙王",
+    "Desc": "远古时代古龙族的首领之一,在原初战争中被混沌之力复活,能够免疫一切燃烧效果",
+    "Icon": "SkeletonSoldier",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2100006,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "野猪骑士",
+    "Desc": "皮糙肉厚,低吼威慑,比普通的猪明显强许多",
+    "Icon": "HogRider",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2100007,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "肥仔",
+    "Desc": "据说是史莱姆进化生物,长着一张大嘴巴,可以造成高额的伤害",
+    "Icon": "FatBoy",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 2100008,
+    "Type": 6,
+    "BringCount": 1,
+    "Name": "骷髅兵",
+    "Desc": "头戴盔甲,手持武器,极具攻击性",
+    "Icon": "SkeletonSoldier",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 333001,
+    "Type": 7,
+    "BringCount": 1,
+    "Name": "主城",
+    "Desc": "",
+    "Icon": "building10",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 400010,
+    "Type": 9,
+    "BringCount": 1,
+    "Name": "流浪剑客",
+    "Desc": "西岚拔刀,对敌人进行斩击",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 400011,
+    "Type": 9,
+    "BringCount": 1,
+    "Name": "风暴游侠",
+    "Desc": "翎波动弓弦,对敌人射出一支箭矢",
+    "Icon": "AnNaNew",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 400012,
+    "Type": 9,
+    "BringCount": 1,
+    "Name": "幽邃法师",
+    "Desc": "",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  },
+  {
+    "Id": 400014,
+    "Type": 9,
+    "BringCount": 1,
+    "Name": "月痕圣女",
+    "Desc": "",
+    "Icon": "",
+    "State": 0,
+    "ConvertFragment": [],
+    "UnLockLevel": 0
+  }
+]

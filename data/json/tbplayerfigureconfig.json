@@ -1,0 +1,894 @@
+[
+  {
+    "Id": 1001,
+    "Type": 0,
+    "Quality": 2,
+    "UnlockItemId": 1170001,
+    "Sex": 2,
+    "Name": "黑翅膀01",
+    "Desc": "攻击速度+5",
+    "Icon": "BlackWing02",
+    "ShowSpine": [
+      "wing_all_black01"
+    ],
+    "Attributes": [
+      {
+        "Type": 4,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1002,
+    "Type": 0,
+    "Quality": 3,
+    "UnlockItemId": 1170002,
+    "Sex": 2,
+    "Name": "黑翅膀02",
+    "Desc": "攻击速度+10",
+    "Icon": "BlackWing01",
+    "ShowSpine": [
+      "wing_all_black02"
+    ],
+    "Attributes": [
+      {
+        "Type": 4,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1003,
+    "Type": 0,
+    "Quality": 2,
+    "UnlockItemId": 1170003,
+    "Sex": 2,
+    "Name": "白翅膀01",
+    "Desc": "攻击速度+5",
+    "Icon": "WhiteWing02",
+    "ShowSpine": [
+      "wing_all_white01"
+    ],
+    "Attributes": [
+      {
+        "Type": 4,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1004,
+    "Type": 0,
+    "Quality": 3,
+    "UnlockItemId": 1170004,
+    "Sex": 2,
+    "Name": "白翅膀02",
+    "Desc": "攻击速度+10",
+    "Icon": "WhiteWing01",
+    "ShowSpine": [
+      "wing_all_white02"
+    ],
+    "Attributes": [
+      {
+        "Type": 4,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1005,
+    "Type": 1,
+    "Quality": 2,
+    "UnlockItemId": 1170005,
+    "Sex": 0,
+    "Name": "棕色西装",
+    "Desc": "生命值+25",
+    "Icon": "Clothes_Boy01",
+    "ShowSpine": [
+      "clothes_boy_brown01",
+      "clothes_boy_brown01_l",
+      "clothes_boy_brown01_r"
+    ],
+    "Attributes": [
+      {
+        "Type": 0,
+        "Value": 25,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1006,
+    "Type": 1,
+    "Quality": 2,
+    "UnlockItemId": 1170006,
+    "Sex": 0,
+    "Name": "白色T恤",
+    "Desc": "生命值+25",
+    "Icon": "Clothes_Boy02",
+    "ShowSpine": [
+      "clothes_boy_white01",
+      "clothes_boy_white01_l",
+      "clothes_boy_white01_r"
+    ],
+    "Attributes": [
+      {
+        "Type": 0,
+        "Value": 25,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1007,
+    "Type": 1,
+    "Quality": 3,
+    "UnlockItemId": 1170007,
+    "Sex": 1,
+    "Name": "粉色蝴蝶结",
+    "Desc": "生命值+50",
+    "Icon": "Clothes_Girl01",
+    "ShowSpine": [
+      "clothes_girl_pink01"
+    ],
+    "Attributes": [
+      {
+        "Type": 0,
+        "Value": 50,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1008,
+    "Type": 1,
+    "Quality": 3,
+    "UnlockItemId": 1170008,
+    "Sex": 1,
+    "Name": "粉色上衣",
+    "Desc": "生命值+50",
+    "Icon": "Clothes_Girl02",
+    "ShowSpine": [
+      "clothes_girl_pink02"
+    ],
+    "Attributes": [
+      {
+        "Type": 0,
+        "Value": 50,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1009,
+    "Type": 1,
+    "Quality": 3,
+    "UnlockItemId": 1170009,
+    "Sex": 1,
+    "Name": "白色T恤",
+    "Desc": "生命值+50",
+    "Icon": "Clothes_Girl03",
+    "ShowSpine": [
+      "clothes_girl_white01",
+      "clothes_girl_white01_l",
+      "clothes_girl_white01_r"
+    ],
+    "Attributes": [
+      {
+        "Type": 0,
+        "Value": 50,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1010,
+    "Type": 2,
+    "Quality": 2,
+    "UnlockItemId": 1170010,
+    "Sex": 2,
+    "Name": "长胡子",
+    "Desc": "魔法强度+5",
+    "Icon": "Mustache",
+    "ShowSpine": [
+      "facing_all_mustache01"
+    ],
+    "Attributes": [
+      {
+        "Type": 3,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1011,
+    "Type": 3,
+    "Quality": 2,
+    "UnlockItemId": 1170011,
+    "Sex": 0,
+    "Name": "棕色头发01",
+    "Desc": "魔法抗性+5",
+    "Icon": "Hair_Boy02",
+    "ShowSpine": [
+      "hair_boy_brown01"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1012,
+    "Type": 3,
+    "Quality": 2,
+    "UnlockItemId": 1170012,
+    "Sex": 0,
+    "Name": "灰色头发01",
+    "Desc": "魔法抗性+5",
+    "Icon": "Hair_Boy04",
+    "ShowSpine": [
+      "hair_boy_gray01"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1013,
+    "Type": 3,
+    "Quality": 2,
+    "UnlockItemId": 1170013,
+    "Sex": 0,
+    "Name": "灰色头发02",
+    "Desc": "魔法抗性+5",
+    "Icon": "Hair_Boy01",
+    "ShowSpine": [
+      "hair_boy_gray02"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1014,
+    "Type": 3,
+    "Quality": 3,
+    "UnlockItemId": 1170014,
+    "Sex": 0,
+    "Name": "黄色头发01",
+    "Desc": "魔法抗性+10",
+    "Icon": "Hair_Boy03",
+    "ShowSpine": [
+      "hair_boy_yellow01"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1015,
+    "Type": 3,
+    "Quality": 3,
+    "UnlockItemId": 1170015,
+    "Sex": 0,
+    "Name": "黄色头发02",
+    "Desc": "魔法抗性+10",
+    "Icon": "Hair_Boy05",
+    "ShowSpine": [
+      "hair_boy_yellow02"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1016,
+    "Type": 3,
+    "Quality": 3,
+    "UnlockItemId": 1170016,
+    "Sex": 0,
+    "Name": "黄色头发03",
+    "Desc": "魔法抗性+10",
+    "Icon": "Hair_Boy06",
+    "ShowSpine": [
+      "hair_boy_yellow03"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1017,
+    "Type": 3,
+    "Quality": 4,
+    "UnlockItemId": 1170017,
+    "Sex": 1,
+    "Name": "棕色头发01",
+    "Desc": "魔法抗性+25",
+    "Icon": "Hair_Girl03",
+    "ShowSpine": [
+      "hair_girl_brown01"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 25,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1018,
+    "Type": 3,
+    "Quality": 4,
+    "UnlockItemId": 1170018,
+    "Sex": 1,
+    "Name": "棕色头发02",
+    "Desc": "魔法抗性+25",
+    "Icon": "Hair_Girl02",
+    "ShowSpine": [
+      "hair_girl_brown02"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 25,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1019,
+    "Type": 3,
+    "Quality": 3,
+    "UnlockItemId": 1170019,
+    "Sex": 1,
+    "Name": "黄色头发01",
+    "Desc": "魔法抗性+10",
+    "Icon": "Hair_Girl01",
+    "ShowSpine": [
+      "hair_girl_yellow01"
+    ],
+    "Attributes": [
+      {
+        "Type": 6,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1020,
+    "Type": 4,
+    "Quality": 2,
+    "UnlockItemId": 1170020,
+    "Sex": 2,
+    "Name": "猫耳",
+    "Desc": "暴击率+0.5%",
+    "Icon": "CatEars",
+    "ShowSpine": [
+      "hat_all_catears"
+    ],
+    "Attributes": [
+      {
+        "Type": 7,
+        "Value": 0.005,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1021,
+    "Type": 4,
+    "Quality": 2,
+    "UnlockItemId": 1170021,
+    "Sex": 2,
+    "Name": "兔耳",
+    "Desc": "暴击率+0.5%",
+    "Icon": "RabbitEars",
+    "ShowSpine": [
+      "hat_all_rabbitears"
+    ],
+    "Attributes": [
+      {
+        "Type": 7,
+        "Value": 0.005,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1022,
+    "Type": 4,
+    "Quality": 2,
+    "UnlockItemId": 1170022,
+    "Sex": 2,
+    "Name": "狼耳",
+    "Desc": "暴击率+0.5%",
+    "Icon": "WolfEars",
+    "ShowSpine": [
+      "hat_all_wolfears"
+    ],
+    "Attributes": [
+      {
+        "Type": 7,
+        "Value": 0.005,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1023,
+    "Type": 4,
+    "Quality": 3,
+    "UnlockItemId": 1170023,
+    "Sex": 2,
+    "Name": "斗篷",
+    "Desc": "暴击率+1%",
+    "Icon": "Cloak",
+    "ShowSpine": [
+      "hat_all_cloak01"
+    ],
+    "Attributes": [
+      {
+        "Type": 7,
+        "Value": 0.01,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1024,
+    "Type": 4,
+    "Quality": 3,
+    "UnlockItemId": 1170024,
+    "Sex": 2,
+    "Name": "狐狸帽子",
+    "Desc": "暴击率+1%",
+    "Icon": "FoxHat",
+    "ShowSpine": [
+      "hat_all_foxhat_f",
+      "hat_all_foxhat_b"
+    ],
+    "Attributes": [
+      {
+        "Type": 7,
+        "Value": 0.01,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1025,
+    "Type": 4,
+    "Quality": 3,
+    "UnlockItemId": 1170025,
+    "Sex": 2,
+    "Name": "高级魔法帽子",
+    "Desc": "魔法强度+10",
+    "Icon": "MagicHat",
+    "ShowSpine": [
+      "hat_all_magichat_f",
+      "hat_all_magichat_b"
+    ],
+    "Attributes": [
+      {
+        "Type": 3,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1026,
+    "Type": 5,
+    "Quality": 2,
+    "UnlockItemId": 1170026,
+    "Sex": 0,
+    "Name": "黑色皮鞋",
+    "Desc": "护甲+5",
+    "Icon": "Shoes_Boy01",
+    "ShowSpine": [
+      "shoes_boy_black01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1027,
+    "Type": 5,
+    "Quality": 2,
+    "UnlockItemId": 1170027,
+    "Sex": 0,
+    "Name": "蓝色运动鞋",
+    "Desc": "护甲+5",
+    "Icon": "Shoes_Boy02",
+    "ShowSpine": [
+      "shoes_boy_blue01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1028,
+    "Type": 5,
+    "Quality": 2,
+    "UnlockItemId": 1170028,
+    "Sex": 1,
+    "Name": "黑色高跟鞋",
+    "Desc": "护甲+5",
+    "Icon": "Shoes_Girl01",
+    "ShowSpine": [
+      "shoes_girl_black01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1029,
+    "Type": 5,
+    "Quality": 3,
+    "UnlockItemId": 1170029,
+    "Sex": 1,
+    "Name": "粉色运动鞋",
+    "Desc": "护甲+10",
+    "Icon": "Shoes_Girl02",
+    "ShowSpine": [
+      "shoes_girl_pink01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1030,
+    "Type": 6,
+    "Quality": 2,
+    "UnlockItemId": 1170030,
+    "Sex": 0,
+    "Name": "棕色西装裤",
+    "Desc": "护甲+5",
+    "Icon": "Trousers_Boy01",
+    "ShowSpine": [
+      "trousers_boy_brown01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1031,
+    "Type": 6,
+    "Quality": 2,
+    "UnlockItemId": 1170031,
+    "Sex": 0,
+    "Name": "白色短裤",
+    "Desc": "护甲+5",
+    "Icon": "Trousers_Boy02",
+    "ShowSpine": [
+      "trousers_boy_white01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1032,
+    "Type": 6,
+    "Quality": 3,
+    "UnlockItemId": 1170032,
+    "Sex": 1,
+    "Name": "黑色短裙",
+    "Desc": "护甲+10",
+    "Icon": "Skirt_Girl03",
+    "ShowSpine": [
+      "trousers_girl_black01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1033,
+    "Type": 6,
+    "Quality": 3,
+    "UnlockItemId": 1170033,
+    "Sex": 1,
+    "Name": "粉色短裙",
+    "Desc": "护甲+10",
+    "Icon": "Skirt_Girl02",
+    "ShowSpine": [
+      "trousers_girl_pink01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1034,
+    "Type": 6,
+    "Quality": 3,
+    "UnlockItemId": 1170034,
+    "Sex": 1,
+    "Name": "白色长裙",
+    "Desc": "护甲+10",
+    "Icon": "Skirt_Girl01",
+    "ShowSpine": [
+      "trousers_girl_white01"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1035,
+    "Type": 6,
+    "Quality": 4,
+    "UnlockItemId": 1170035,
+    "Sex": 1,
+    "Name": "白色长裤",
+    "Desc": "护甲+25",
+    "Icon": "Trousers_Girl04",
+    "ShowSpine": [
+      "trousers_girl_white02"
+    ],
+    "Attributes": [
+      {
+        "Type": 5,
+        "Value": 25,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1036,
+    "Type": 7,
+    "Quality": 3,
+    "UnlockItemId": 1170036,
+    "Sex": 2,
+    "Name": "木杖",
+    "Desc": "魔法强度+10",
+    "Icon": "Wand01",
+    "ShowSpine": [
+      "weapon_all_wand01"
+    ],
+    "Attributes": [
+      {
+        "Type": 3,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1037,
+    "Type": 7,
+    "Quality": 3,
+    "UnlockItemId": 1170037,
+    "Sex": 2,
+    "Name": "法杖",
+    "Desc": "魔法强度+10",
+    "Icon": "Wand02",
+    "ShowSpine": [
+      "weapon_all_wand02"
+    ],
+    "Attributes": [
+      {
+        "Type": 3,
+        "Value": 10,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": []
+  },
+  {
+    "Id": 1038,
+    "Type": 4,
+    "Quality": 2,
+    "UnlockItemId": 1170038,
+    "Sex": 2,
+    "Name": "魔法帽子",
+    "Desc": "魔法强度+5",
+    "Icon": "MagicHat",
+    "ShowSpine": [
+      "hat_all_magichat02_f",
+      "hat_all_magichat02_b"
+    ],
+    "Attributes": [
+      {
+        "Type": 3,
+        "Value": 5,
+        "ValueType": 1,
+        "EffectParam": 0,
+        "ProbabilityTrigger": 0
+      }
+    ],
+    "SpineEffect": [
+      {
+        "name": "LeaderHatEffect01",
+        "Value": {
+          "x": 15,
+          "y": 156,
+          "z": 0
+        }
+      }
+    ]
+  }
+]

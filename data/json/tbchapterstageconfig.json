@@ -1,0 +1,3109 @@
+[
+  {
+    "Id": 1,
+    "DisplayStatus": 0,
+    "Name": "第1-1章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3001001,
+      3001002,
+      3001003
+    ],
+    "InitUnlockStageId": 3001001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 300
+      },
+      {
+        "Id": 1010008,
+        "Num": 3
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 2,
+    "DisplayStatus": 0,
+    "Name": "第1-2章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3002001,
+      3002002,
+      3002003
+    ],
+    "InitUnlockStageId": 3002001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 400
+      },
+      {
+        "Id": 1010008,
+        "Num": 4
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 3,
+    "DisplayStatus": 0,
+    "Name": "第1-3章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3003001,
+      3003002,
+      3003003
+    ],
+    "InitUnlockStageId": 3003001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 500
+      },
+      {
+        "Id": 1010008,
+        "Num": 5
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000002,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 4,
+    "DisplayStatus": 0,
+    "Name": "第2-1章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3004001,
+      3004002,
+      3004003
+    ],
+    "InitUnlockStageId": 3004001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 600
+      },
+      {
+        "Id": 1010008,
+        "Num": 6
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000002,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 5,
+    "DisplayStatus": 0,
+    "Name": "第2-2章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3005001,
+      3005002,
+      3005003
+    ],
+    "InitUnlockStageId": 3005001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 700
+      },
+      {
+        "Id": 1010008,
+        "Num": 7
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000002,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          1
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          1,
+          1
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 6,
+    "DisplayStatus": 0,
+    "Name": "第2-3章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3006001,
+      3006002,
+      3006003
+    ],
+    "InitUnlockStageId": 3006001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 800
+      },
+      {
+        "Id": 1010008,
+        "Num": 8
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000003,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          1
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 7,
+    "DisplayStatus": 0,
+    "Name": "第3-1章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3007001,
+      3007002,
+      3007003
+    ],
+    "InitUnlockStageId": 3007001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 900
+      },
+      {
+        "Id": 1010008,
+        "Num": 9
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000003,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          1
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 8,
+    "DisplayStatus": 0,
+    "Name": "第3-2章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3008001,
+      3008002,
+      3008003
+    ],
+    "InitUnlockStageId": 3008001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1000
+      },
+      {
+        "Id": 1010008,
+        "Num": 10
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000003,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          1
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 9,
+    "DisplayStatus": 0,
+    "Name": "第3-3章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3009001,
+      3009002,
+      3009003
+    ],
+    "InitUnlockStageId": 3009001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1100
+      },
+      {
+        "Id": 1010008,
+        "Num": 11
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000003,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          1
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 10,
+    "DisplayStatus": 0,
+    "Name": "第4-1章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3010001,
+      3010002,
+      3010003
+    ],
+    "InitUnlockStageId": 3010001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1200
+      },
+      {
+        "Id": 1010008,
+        "Num": 12
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          10,
+          10
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          1
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 11,
+    "DisplayStatus": 0,
+    "Name": "第4-2章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3011001,
+      3011002,
+      3011003
+    ],
+    "InitUnlockStageId": 3011001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1300
+      },
+      {
+        "Id": 1010008,
+        "Num": 13
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 12,
+    "DisplayStatus": 0,
+    "Name": "第4-3章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3012001,
+      3012002,
+      3012003
+    ],
+    "InitUnlockStageId": 3012001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1400
+      },
+      {
+        "Id": 1010008,
+        "Num": 14
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 13,
+    "DisplayStatus": 0,
+    "Name": "第5-1章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3013001,
+      3013002,
+      3013003
+    ],
+    "InitUnlockStageId": 3013001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1500
+      },
+      {
+        "Id": 1010008,
+        "Num": 15
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 14,
+    "DisplayStatus": 0,
+    "Name": "第5-2章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3014001,
+      3014002,
+      3014003
+    ],
+    "InitUnlockStageId": 3014001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1600
+      },
+      {
+        "Id": 1010008,
+        "Num": 16
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 15,
+    "DisplayStatus": 0,
+    "Name": "第5-3章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3015001,
+      3015002,
+      3015003
+    ],
+    "InitUnlockStageId": 3015001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1700
+      },
+      {
+        "Id": 1010008,
+        "Num": 17
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 16,
+    "DisplayStatus": 0,
+    "Name": "第6-1章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3016001,
+      3016002,
+      3016003
+    ],
+    "InitUnlockStageId": 3016001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1800
+      },
+      {
+        "Id": 1010008,
+        "Num": 18
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 17,
+    "DisplayStatus": 0,
+    "Name": "第6-2章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3017001,
+      3017002,
+      3017003
+    ],
+    "InitUnlockStageId": 3017001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 1900
+      },
+      {
+        "Id": 1010008,
+        "Num": 19
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 18,
+    "DisplayStatus": 0,
+    "Name": "第6-3章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3018001,
+      3018002,
+      3018003
+    ],
+    "InitUnlockStageId": 3018001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2000
+      },
+      {
+        "Id": 1010008,
+        "Num": 20
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 19,
+    "DisplayStatus": 0,
+    "Name": "第7-1章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3019001,
+      3019002,
+      3019003
+    ],
+    "InitUnlockStageId": 3019001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2100
+      },
+      {
+        "Id": 1010008,
+        "Num": 21
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 20,
+    "DisplayStatus": 0,
+    "Name": "第7-2章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3020001,
+      3020002,
+      3020003
+    ],
+    "InitUnlockStageId": 3020001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2200
+      },
+      {
+        "Id": 1010008,
+        "Num": 22
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          14,
+          14
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          1,
+          2
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 21,
+    "DisplayStatus": 0,
+    "Name": "第7-3章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3021001,
+      3021002,
+      3021003
+    ],
+    "InitUnlockStageId": 3021001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2300
+      },
+      {
+        "Id": 1010008,
+        "Num": 23
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 22,
+    "DisplayStatus": 0,
+    "Name": "第8-1章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3022001,
+      3022002,
+      3022003
+    ],
+    "InitUnlockStageId": 3022001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2400
+      },
+      {
+        "Id": 1010008,
+        "Num": 24
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 23,
+    "DisplayStatus": 0,
+    "Name": "第8-2章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3023001,
+      3023002,
+      3023003
+    ],
+    "InitUnlockStageId": 3023001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2500
+      },
+      {
+        "Id": 1010008,
+        "Num": 25
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 24,
+    "DisplayStatus": 0,
+    "Name": "第8-3章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3024001,
+      3024002,
+      3024003
+    ],
+    "InitUnlockStageId": 3024001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2600
+      },
+      {
+        "Id": 1010008,
+        "Num": 26
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 25,
+    "DisplayStatus": 0,
+    "Name": "第9-1章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3025001,
+      3025002,
+      3025003
+    ],
+    "InitUnlockStageId": 3025001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2700
+      },
+      {
+        "Id": 1010008,
+        "Num": 27
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 26,
+    "DisplayStatus": 0,
+    "Name": "第9-2章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3026001,
+      3026002,
+      3026003
+    ],
+    "InitUnlockStageId": 3026001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2800
+      },
+      {
+        "Id": 1010008,
+        "Num": 28
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 27,
+    "DisplayStatus": 0,
+    "Name": "第9-3章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3027001,
+      3027002,
+      3027003
+    ],
+    "InitUnlockStageId": 3027001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 2900
+      },
+      {
+        "Id": 1010008,
+        "Num": 29
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 28,
+    "DisplayStatus": 0,
+    "Name": "第10-1章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3028001,
+      3028002,
+      3028003
+    ],
+    "InitUnlockStageId": 3028001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3000
+      },
+      {
+        "Id": 1010008,
+        "Num": 30
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 29,
+    "DisplayStatus": 0,
+    "Name": "第10-2章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3029001,
+      3029002,
+      3029003
+    ],
+    "InitUnlockStageId": 3029001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3100
+      },
+      {
+        "Id": 1010008,
+        "Num": 31
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 30,
+    "DisplayStatus": 0,
+    "Name": "第10-3章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3030001,
+      3030002,
+      3030003
+    ],
+    "InitUnlockStageId": 3030001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3200
+      },
+      {
+        "Id": 1010008,
+        "Num": 32
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          20,
+          20
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          6,
+          8
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 31,
+    "DisplayStatus": 0,
+    "Name": "第11-1章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3031001,
+      3031002,
+      3031003
+    ],
+    "InitUnlockStageId": 3031001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3300
+      },
+      {
+        "Id": 1010008,
+        "Num": 33
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 32,
+    "DisplayStatus": 0,
+    "Name": "第11-2章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3032001,
+      3032002,
+      3032003
+    ],
+    "InitUnlockStageId": 3032001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3400
+      },
+      {
+        "Id": 1010008,
+        "Num": 34
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 33,
+    "DisplayStatus": 0,
+    "Name": "第11-3章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3033001,
+      3033002,
+      3033003
+    ],
+    "InitUnlockStageId": 3033001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3500
+      },
+      {
+        "Id": 1010008,
+        "Num": 35
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 34,
+    "DisplayStatus": 0,
+    "Name": "第12-1章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3034001,
+      3034002,
+      3034003
+    ],
+    "InitUnlockStageId": 3034001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3600
+      },
+      {
+        "Id": 1010008,
+        "Num": 36
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 35,
+    "DisplayStatus": 0,
+    "Name": "第12-2章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3035001,
+      3035002,
+      3035003
+    ],
+    "InitUnlockStageId": 3035001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3700
+      },
+      {
+        "Id": 1010008,
+        "Num": 37
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 36,
+    "DisplayStatus": 0,
+    "Name": "第12-3章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3036001,
+      3036002,
+      3036003
+    ],
+    "InitUnlockStageId": 3036001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3800
+      },
+      {
+        "Id": 1010008,
+        "Num": 38
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 37,
+    "DisplayStatus": 0,
+    "Name": "第13-1章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3037001,
+      3037002,
+      3037003
+    ],
+    "InitUnlockStageId": 3037001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 3900
+      },
+      {
+        "Id": 1010008,
+        "Num": 39
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 38,
+    "DisplayStatus": 0,
+    "Name": "第13-2章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3038001,
+      3038002,
+      3038003
+    ],
+    "InitUnlockStageId": 3038001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4000
+      },
+      {
+        "Id": 1010008,
+        "Num": 40
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 39,
+    "DisplayStatus": 0,
+    "Name": "第13-3章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3039001,
+      3039002,
+      3039003
+    ],
+    "InitUnlockStageId": 3039001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4100
+      },
+      {
+        "Id": 1010008,
+        "Num": 41
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 40,
+    "DisplayStatus": 0,
+    "Name": "第14-1章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3040001,
+      3040002,
+      3040003
+    ],
+    "InitUnlockStageId": 3040001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4200
+      },
+      {
+        "Id": 1010008,
+        "Num": 42
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          26,
+          26
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 41,
+    "DisplayStatus": 0,
+    "Name": "第14-2章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3041001,
+      3041002,
+      3041003
+    ],
+    "InitUnlockStageId": 3041001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4300
+      },
+      {
+        "Id": 1010008,
+        "Num": 43
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 42,
+    "DisplayStatus": 0,
+    "Name": "第14-3章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3042001,
+      3042002,
+      3042003
+    ],
+    "InitUnlockStageId": 3042001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4400
+      },
+      {
+        "Id": 1010008,
+        "Num": 44
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 43,
+    "DisplayStatus": 0,
+    "Name": "第15-1章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3043001,
+      3043002,
+      3043003
+    ],
+    "InitUnlockStageId": 3043001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4500
+      },
+      {
+        "Id": 1010008,
+        "Num": 45
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 44,
+    "DisplayStatus": 0,
+    "Name": "第15-2章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3044001,
+      3044002,
+      3044003
+    ],
+    "InitUnlockStageId": 3044001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4600
+      },
+      {
+        "Id": 1010008,
+        "Num": 46
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 45,
+    "DisplayStatus": 0,
+    "Name": "第15-3章",
+    "Icon": "Island3",
+    "AdveBg": "DesertBg",
+    "Desc": "",
+    "Stages": [
+      3045001,
+      3045002,
+      3045003
+    ],
+    "InitUnlockStageId": 3045001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4700
+      },
+      {
+        "Id": 1010008,
+        "Num": 47
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 46,
+    "DisplayStatus": 0,
+    "Name": "第16-1章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3046001,
+      3046002,
+      3046003
+    ],
+    "InitUnlockStageId": 3046001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4800
+      },
+      {
+        "Id": 1010008,
+        "Num": 48
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 47,
+    "DisplayStatus": 0,
+    "Name": "第16-2章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3047001,
+      3047002,
+      3047003
+    ],
+    "InitUnlockStageId": 3047001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 4900
+      },
+      {
+        "Id": 1010008,
+        "Num": 49
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 48,
+    "DisplayStatus": 0,
+    "Name": "第16-3章",
+    "Icon": "Island1",
+    "AdveBg": "DaytimeGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3048001,
+      3048002,
+      3048003
+    ],
+    "InitUnlockStageId": 3048001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 5000
+      },
+      {
+        "Id": 1010008,
+        "Num": 50
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 49,
+    "DisplayStatus": 0,
+    "Name": "第17-1章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3049001,
+      3049002,
+      3049003
+    ],
+    "InitUnlockStageId": 3049001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 5100
+      },
+      {
+        "Id": 1010008,
+        "Num": 51
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 50,
+    "DisplayStatus": 0,
+    "Name": "第17-2章",
+    "Icon": "Island2",
+    "AdveBg": "NightGrasslandBg",
+    "Desc": "",
+    "Stages": [
+      3050001,
+      3050002,
+      3050003
+    ],
+    "InitUnlockStageId": 3050001,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 5200
+      },
+      {
+        "Id": 1010008,
+        "Num": 52
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10000004,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          32,
+          32
+        ]
+      },
+      {
+        "Id": 10010001,
+        "RandomTrigger": 1,
+        "RandomNumRange": [
+          4,
+          6
+        ]
+      },
+      {
+        "Id": 10010002,
+        "RandomTrigger": 0.3,
+        "RandomNumRange": [
+          2,
+          4
+        ]
+      },
+      {
+        "Id": 10020001,
+        "RandomTrigger": 0.7,
+        "RandomNumRange": [
+          8,
+          10
+        ]
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 51,
+    "DisplayStatus": 1,
+    "Name": "序章",
+    "Icon": "",
+    "AdveBg": "",
+    "Desc": "",
+    "Stages": [],
+    "InitUnlockStageId": 0,
+    "ClearRewards": [],
+    "AfkRewards": [
+      {
+        "Id": 1010001,
+        "Num": 200
+      },
+      {
+        "Id": 1010008,
+        "Num": 1
+      },
+      {
+        "Id": 1020010,
+        "Num": 3
+      }
+    ],
+    "AfkRewardGroups": [
+      {
+        "Id": 10050002,
+        "RandomTrigger": 6,
+        "RandomNumRange": []
+      },
+      {
+        "Id": 10000004,
+        "RandomTrigger": 3,
+        "RandomNumRange": []
+      }
+    ],
+    "ClearScores": []
+  },
+  {
+    "Id": 52,
+    "DisplayStatus": 2,
+    "Name": "地图一",
+    "Icon": "",
+    "AdveBg": "",
+    "Desc": "",
+    "Stages": [
+      4001001,
+      4001002,
+      4001003,
+      4001004,
+      4001005,
+      4001006,
+      4001007,
+      4001008,
+      4001009,
+      4001010,
+      4001011,
+      4001012
+    ],
+    "InitUnlockStageId": 4001001,
+    "ClearRewards": [],
+    "AfkRewards": [],
+    "AfkRewardGroups": [],
+    "ClearScores": []
+  },
+  {
+    "Id": 53,
+    "DisplayStatus": 2,
+    "Name": "地图二",
+    "Icon": "",
+    "AdveBg": "",
+    "Desc": "",
+    "Stages": [
+      4001001,
+      4001002,
+      4001003,
+      4001004,
+      4001005,
+      4001006,
+      4001007,
+      4001008,
+      4001009,
+      4001010,
+      4001011,
+      4001012
+    ],
+    "InitUnlockStageId": 4001002,
+    "ClearRewards": [],
+    "AfkRewards": [],
+    "AfkRewardGroups": [],
+    "ClearScores": []
+  },
+  {
+    "Id": 54,
+    "DisplayStatus": 2,
+    "Name": "地图三",
+    "Icon": "",
+    "AdveBg": "",
+    "Desc": "",
+    "Stages": [
+      4001001,
+      4001002,
+      4001003,
+      4001004,
+      4001005,
+      4001006,
+      4001007,
+      4001008,
+      4001009,
+      4001010,
+      4001011,
+      4001012
+    ],
+    "InitUnlockStageId": 4001003,
+    "ClearRewards": [],
+    "AfkRewards": [],
+    "AfkRewardGroups": [],
+    "ClearScores": []
+  },
+  {
+    "Id": 55,
+    "DisplayStatus": 2,
+    "Name": "地图四",
+    "Icon": "",
+    "AdveBg": "",
+    "Desc": "",
+    "Stages": [
+      4001001,
+      4001002,
+      4001003,
+      4001004,
+      4001005,
+      4001006,
+      4001007,
+      4001008,
+      4001009,
+      4001010,
+      4001011,
+      4001012
+    ],
+    "InitUnlockStageId": 4001004,
+    "ClearRewards": [],
+    "AfkRewards": [],
+    "AfkRewardGroups": [],
+    "ClearScores": []
+  },
+  {
+    "Id": 56,
+    "DisplayStatus": 3,
+    "Name": "世界领主",
+    "Icon": "",
+    "AdveBg": "",
+    "Desc": "",
+    "Stages": [
+      5001001
+    ],
+    "InitUnlockStageId": 5001001,
+    "ClearRewards": [],
+    "AfkRewards": [],
+    "AfkRewardGroups": [],
+    "ClearScores": []
+  },
+  {
+    "Id": 101,
+    "DisplayStatus": 4,
+    "Name": "大秘境",
+    "Icon": "",
+    "AdveBg": "",
+    "Desc": "",
+    "Stages": [
+      3100001,
+      3100002,
+      3100003,
+      3100004,
+      3100005,
+      3100006,
+      3100007,
+      3100008,
+      3100009,
+      3100010
+    ],
+    "InitUnlockStageId": 3100001,
+    "ClearRewards": [],
+    "AfkRewards": [],
+    "AfkRewardGroups": [],
+    "ClearScores": []
+  }
+]

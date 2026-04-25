@@ -1,0 +1,2096 @@
+[
+  {
+    "Id": 1,
+    "LevelList": [
+      {
+        "Level": 1,
+        "MaxMana": 11,
+        "CityExp": 30,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          1,
+          1
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 2,
+        "MaxMana": 12,
+        "CityExp": 60,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          2,
+          2
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 3,
+        "MaxMana": 13,
+        "CityExp": 90,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          2,
+          2
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 4,
+        "MaxMana": 14,
+        "CityExp": 90,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          3,
+          3
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 5,
+        "MaxMana": 15,
+        "CityExp": 120,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          3,
+          3
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 6,
+        "MaxMana": 16,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 7,
+        "MaxMana": 17,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 8,
+        "MaxMana": 18,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 9,
+        "MaxMana": 19,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 10,
+        "MaxMana": 20,
+        "CityExp": 99999999,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 11,
+        "MaxMana": 20,
+        "CityExp": 0,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "LevelList": [
+      {
+        "Level": 1,
+        "MaxMana": 11,
+        "CityExp": 30,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          1,
+          1
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 2,
+        "MaxMana": 12,
+        "CityExp": 60,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          2,
+          2
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 3,
+        "MaxMana": 13,
+        "CityExp": 90,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          2,
+          2
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 4,
+        "MaxMana": 14,
+        "CityExp": 90,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          3,
+          3
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 5,
+        "MaxMana": 15,
+        "CityExp": 120,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 6,
+        "MaxMana": 16,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 7,
+        "MaxMana": 17,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 8,
+        "MaxMana": 18,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 9,
+        "MaxMana": 19,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 10,
+        "MaxMana": 20,
+        "CityExp": 99999999,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 11,
+        "MaxMana": 20,
+        "CityExp": 0,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "LevelList": [
+      {
+        "Level": 1,
+        "MaxMana": 11,
+        "CityExp": 30,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          1,
+          1
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 2,
+        "MaxMana": 12,
+        "CityExp": 60,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          2,
+          2
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 3,
+        "MaxMana": 13,
+        "CityExp": 90,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          2,
+          2
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 4,
+        "MaxMana": 14,
+        "CityExp": 90,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          3,
+          3
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 5,
+        "MaxMana": 15,
+        "CityExp": 120,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 6,
+        "MaxMana": 16,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 7,
+        "MaxMana": 17,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 8,
+        "MaxMana": 18,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 9,
+        "MaxMana": 19,
+        "CityExp": 240,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 10,
+        "MaxMana": 20,
+        "CityExp": 99999999,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      },
+      {
+        "Level": 11,
+        "MaxMana": 20,
+        "CityExp": 0,
+        "PlayerExp": 0,
+        "RewardGroup": "",
+        "Rewards": [],
+        "HaloRandomRange": [
+          4,
+          4
+        ],
+        "RotaryTableOpenNum": 1,
+        "RotaryTableRewardData": [
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "GreatLucky",
+            "Num": 100
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          },
+          {
+            "ImageBg": "LargeLucky",
+            "Num": 75
+          },
+          {
+            "ImageBg": "LittleLucky",
+            "Num": 20
+          },
+          {
+            "ImageBg": "MiddleLucky",
+            "Num": 50
+          }
+        ]
+      }
+    ]
+  }
+]

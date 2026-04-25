@@ -1,0 +1,2290 @@
+[
+  {
+    "Id": 1,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070101,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 2,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070103,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 3,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070104,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 4,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070105,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 5,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070110,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 6,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070111,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 7,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070112,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 8,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070113,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 9,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070114,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 10,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070201,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 11,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070202,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 12,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070203,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 13,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070204,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 14,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070207,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 15,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070208,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 16,
+    "CardGroup": 1,
+    "Quality": 1,
+    "ItemId": 1070210,
+    "ItemNum": 10,
+    "Weight": 6268
+  },
+  {
+    "Id": 17,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070101,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 18,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070103,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 19,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070104,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 20,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070105,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 21,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070110,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 22,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070111,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 23,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070112,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 24,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070113,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 25,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070114,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 26,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070201,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 27,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070202,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 28,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070203,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 29,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070204,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 30,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070207,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 31,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070208,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 32,
+    "CardGroup": 1,
+    "Quality": 2,
+    "ItemId": 1070210,
+    "ItemNum": 40,
+    "Weight": 2929
+  },
+  {
+    "Id": 33,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070101,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 34,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070103,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 35,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070104,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 36,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070105,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 37,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070110,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 38,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070111,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 39,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070112,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 40,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070113,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 41,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070114,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 42,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070201,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 43,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070202,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 44,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070203,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 45,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070204,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 46,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070207,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 47,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070208,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 48,
+    "CardGroup": 1,
+    "Quality": 3,
+    "ItemId": 1070210,
+    "ItemNum": 70,
+    "Weight": 646
+  },
+  {
+    "Id": 49,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070101,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 50,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070103,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 51,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070104,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 52,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070105,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 53,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070110,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 54,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070111,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 55,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070112,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 56,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070113,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 57,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070114,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 58,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070201,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 59,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070202,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 60,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070203,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 61,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070204,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 62,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070207,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 63,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070208,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 64,
+    "CardGroup": 1,
+    "Quality": 4,
+    "ItemId": 1070210,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 65,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051001,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 66,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051002,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 67,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051003,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 68,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051004,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 69,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051005,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 70,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051006,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 71,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051007,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 72,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051008,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 73,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051009,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 74,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051010,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 75,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051011,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 76,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051012,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 77,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051013,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 78,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051014,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 79,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051015,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 80,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051016,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 81,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051017,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 82,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051018,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 83,
+    "CardGroup": 2,
+    "Quality": 1,
+    "ItemId": 1051019,
+    "ItemNum": 1,
+    "Weight": 9254
+  },
+  {
+    "Id": 84,
+    "CardGroup": 2,
+    "Quality": 2,
+    "ItemId": 1052020,
+    "ItemNum": 1,
+    "Weight": 586
+  },
+  {
+    "Id": 85,
+    "CardGroup": 2,
+    "Quality": 2,
+    "ItemId": 1052023,
+    "ItemNum": 1,
+    "Weight": 586
+  },
+  {
+    "Id": 86,
+    "CardGroup": 2,
+    "Quality": 2,
+    "ItemId": 1052024,
+    "ItemNum": 1,
+    "Weight": 586
+  },
+  {
+    "Id": 87,
+    "CardGroup": 2,
+    "Quality": 2,
+    "ItemId": 1052028,
+    "ItemNum": 1,
+    "Weight": 586
+  },
+  {
+    "Id": 88,
+    "CardGroup": 2,
+    "Quality": 3,
+    "ItemId": 1053020,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 89,
+    "CardGroup": 2,
+    "Quality": 3,
+    "ItemId": 1053021,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 90,
+    "CardGroup": 2,
+    "Quality": 3,
+    "ItemId": 1053022,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 91,
+    "CardGroup": 2,
+    "Quality": 3,
+    "ItemId": 1053023,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 92,
+    "CardGroup": 2,
+    "Quality": 3,
+    "ItemId": 1053024,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 93,
+    "CardGroup": 2,
+    "Quality": 3,
+    "ItemId": 1053025,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 94,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054020,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 95,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054024,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 96,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054025,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 97,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054026,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 98,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054027,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 99,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054028,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 100,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054040,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 101,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054041,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 102,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054042,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 103,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054043,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 104,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054044,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 105,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054045,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 106,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054046,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 107,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054047,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 108,
+    "CardGroup": 2,
+    "Quality": 4,
+    "ItemId": 1054048,
+    "ItemNum": 1,
+    "Weight": 31
+  },
+  {
+    "Id": 109,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191001,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 110,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191002,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 111,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191003,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 112,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191004,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 113,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191005,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 114,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191006,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 115,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191007,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 116,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191008,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 117,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191009,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 118,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191010,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 119,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191011,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 120,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191012,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 121,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191013,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 122,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191014,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 123,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191015,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 124,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191016,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 125,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191017,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 126,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191018,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 127,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191019,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 128,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191020,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 129,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191021,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 130,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191022,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 131,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191023,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 132,
+    "CardGroup": 3,
+    "Quality": 2,
+    "ItemId": 1191024,
+    "ItemNum": 1,
+    "Weight": 7000
+  },
+  {
+    "Id": 133,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192001,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 134,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192002,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 135,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192003,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 136,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192004,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 137,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192005,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 138,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192006,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 139,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192007,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 140,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192008,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 141,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192009,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 142,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192010,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 143,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192011,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 144,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192012,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 145,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192013,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 146,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192014,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 147,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192015,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 148,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192016,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 149,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192017,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 150,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192018,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 151,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192019,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 152,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192020,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 153,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192021,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 154,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192022,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 155,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192023,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 156,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192024,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 157,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192025,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 158,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192026,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 159,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192027,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 160,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192028,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 161,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192029,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 162,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192030,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 163,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192031,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 164,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192032,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 165,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192033,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 166,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192034,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 167,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192035,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 168,
+    "CardGroup": 3,
+    "Quality": 3,
+    "ItemId": 1192036,
+    "ItemNum": 1,
+    "Weight": 2900
+  },
+  {
+    "Id": 169,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193001,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 170,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193002,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 171,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193003,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 172,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193004,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 173,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193005,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 174,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193006,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 175,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193007,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 176,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193008,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 177,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193009,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 178,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193010,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 179,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193011,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 180,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193012,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 181,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193013,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 182,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193014,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 183,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193015,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 184,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193016,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 185,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193017,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 186,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193018,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 187,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193019,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 188,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193020,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 189,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193021,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 190,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193022,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 191,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193023,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 192,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193024,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 193,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193025,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 194,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193026,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 195,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193027,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 196,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193028,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 197,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193029,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 198,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193030,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 199,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193031,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 200,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193032,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 201,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193033,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 202,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193034,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 203,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193035,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 204,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193036,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 205,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193037,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 206,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193038,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 207,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193039,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 208,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193040,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 209,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193041,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 210,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193042,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 211,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193043,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 212,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193044,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 213,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193045,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 214,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193046,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 215,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193047,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 216,
+    "CardGroup": 3,
+    "Quality": 4,
+    "ItemId": 1193048,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 217,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070101,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 218,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070103,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 219,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070104,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 220,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070105,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 221,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070110,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 222,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070111,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 223,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070112,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 224,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070113,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 225,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070114,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 226,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070201,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 227,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070202,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 228,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070203,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 229,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070204,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 230,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070207,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 231,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070208,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 232,
+    "CardGroup": 11,
+    "Quality": 4,
+    "ItemId": 1070210,
+    "ItemNum": 100,
+    "Weight": 157
+  },
+  {
+    "Id": 233,
+    "CardGroup": 12,
+    "Quality": 3,
+    "ItemId": 1053020,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 234,
+    "CardGroup": 12,
+    "Quality": 3,
+    "ItemId": 1053021,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 235,
+    "CardGroup": 12,
+    "Quality": 3,
+    "ItemId": 1053022,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 236,
+    "CardGroup": 12,
+    "Quality": 3,
+    "ItemId": 1053023,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 237,
+    "CardGroup": 12,
+    "Quality": 3,
+    "ItemId": 1053024,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 238,
+    "CardGroup": 12,
+    "Quality": 3,
+    "ItemId": 1053025,
+    "ItemNum": 1,
+    "Weight": 129
+  },
+  {
+    "Id": 239,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193001,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 240,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193002,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 241,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193003,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 242,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193004,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 243,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193005,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 244,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193006,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 245,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193007,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 246,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193008,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 247,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193009,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 248,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193010,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 249,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193011,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 250,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193012,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 251,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193013,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 252,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193014,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 253,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193015,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 254,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193016,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 255,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193017,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 256,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193018,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 257,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193019,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 258,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193020,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 259,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193021,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 260,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193022,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 261,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193023,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 262,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193024,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 263,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193025,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 264,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193026,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 265,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193027,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 266,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193028,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 267,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193029,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 268,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193030,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 269,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193031,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 270,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193032,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 271,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193033,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 272,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193034,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 273,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193035,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 274,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193036,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 275,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193037,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 276,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193038,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 277,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193039,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 278,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193040,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 279,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193041,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 280,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193042,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 281,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193043,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 282,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193044,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 283,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193045,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 284,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193046,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 285,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193047,
+    "ItemNum": 1,
+    "Weight": 100
+  },
+  {
+    "Id": 286,
+    "CardGroup": 13,
+    "Quality": 4,
+    "ItemId": 1193048,
+    "ItemNum": 1,
+    "Weight": 100
+  }
+]

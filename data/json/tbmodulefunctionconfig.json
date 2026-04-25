@@ -1,0 +1,891 @@
+[
+  {
+    "Id": 111001,
+    "ModuleType": 0,
+    "Name": "卡组",
+    "Icon": "Cultivate",
+    "Desc": "玩家等级1解锁",
+    "Status": 1,
+    "UnlockUserLv": 1,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 4,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 5,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111002,
+    "ModuleType": 1,
+    "Name": "商店",
+    "Icon": "Shop",
+    "Desc": "玩家等级2解锁",
+    "Status": 1,
+    "UnlockUserLv": 2,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111003,
+    "ModuleType": 2,
+    "Name": "七日签到",
+    "Icon": "SevenDayCheckIn",
+    "Desc": "玩家等级2解锁",
+    "Status": 1,
+    "UnlockUserLv": 2,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111004,
+    "ModuleType": 3,
+    "Name": "英灵升级",
+    "Icon": "YinglingModule",
+    "Desc": "玩家等级3解锁",
+    "Status": 1,
+    "UnlockUserLv": 3,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 4,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 5,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111005,
+    "ModuleType": 5,
+    "Name": "英雄皮肤",
+    "Icon": "YinglingSkin",
+    "Desc": "玩家等级3解锁",
+    "Status": 1,
+    "UnlockUserLv": 3,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111006,
+    "ModuleType": 6,
+    "Name": "世界",
+    "Icon": "Entrance",
+    "Desc": "玩家等级4解锁",
+    "Status": 1,
+    "UnlockUserLv": 4,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111007,
+    "ModuleType": 7,
+    "Name": "天赋",
+    "Icon": "ScarecrowEmblem",
+    "Desc": "玩家等级4解锁",
+    "Status": 1,
+    "UnlockUserLv": 4,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 4,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 5,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 6,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 7,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 8,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 9,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 10,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111008,
+    "ModuleType": 8,
+    "Name": "佩戴装备",
+    "Icon": "Equipment",
+    "Desc": "玩家等级5解锁",
+    "Status": 1,
+    "UnlockUserLv": 5,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 4,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 5,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 6,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111010,
+    "ModuleType": 10,
+    "Name": "宝石迷阵",
+    "Icon": "GemstoneMazeEmblem",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111011,
+    "ModuleType": 11,
+    "Name": "融合石",
+    "Icon": "RuneStone",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 4,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 5,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 6,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111012,
+    "ModuleType": 12,
+    "Name": "任务",
+    "Icon": "Task",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111013,
+    "ModuleType": 13,
+    "Name": "活动",
+    "Icon": "Event",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111014,
+    "ModuleType": 16,
+    "Name": "基金",
+    "Icon": "Fund",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111015,
+    "ModuleType": 15,
+    "Name": "战令",
+    "Icon": "WarOrder",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111016,
+    "ModuleType": 14,
+    "Name": "月卡",
+    "Icon": "MonthlyPass",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111017,
+    "ModuleType": 18,
+    "Name": "首充礼包",
+    "Icon": "FirstRechargeReward",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111018,
+    "ModuleType": 17,
+    "Name": "优惠礼包",
+    "Icon": "GiftPack",
+    "Desc": "玩家等级6解锁",
+    "Status": 1,
+    "UnlockUserLv": 6,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111019,
+    "ModuleType": 19,
+    "Name": "洗炼装备",
+    "Icon": "RuneStone",
+    "Desc": "玩家等级7解锁",
+    "Status": 1,
+    "UnlockUserLv": 7,
+    "UnlockRewards": [],
+    "TipType": 0,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 2,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 3,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 4,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 5,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "StepId": 6,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111020,
+    "ModuleType": 20,
+    "Name": "英灵觉醒",
+    "Icon": "Awakening",
+    "Desc": "玩家等级8解锁",
+    "Status": 1,
+    "UnlockUserLv": 8,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111021,
+    "ModuleType": 21,
+    "Name": "轮语者形象",
+    "Icon": "TentEmblem",
+    "Desc": "玩家等级10解锁",
+    "Status": 1,
+    "UnlockUserLv": 10,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111022,
+    "ModuleType": 22,
+    "Name": "成就系统",
+    "Icon": "StatueEmblem",
+    "Desc": "玩家等级10解锁",
+    "Status": 1,
+    "UnlockUserLv": 10,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111023,
+    "ModuleType": 24,
+    "Name": "世界领主",
+    "Icon": "CaveEmblem",
+    "Desc": "玩家等级15解锁",
+    "Status": 1,
+    "UnlockUserLv": 15,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  {
+    "Id": 111024,
+    "ModuleType": 23,
+    "Name": "奇幻秘境",
+    "Icon": "PortalEmblem",
+    "Desc": "玩家等级15解锁",
+    "Status": 1,
+    "UnlockUserLv": 15,
+    "UnlockRewards": [],
+    "TipType": 1,
+    "StepList": [
+      {
+        "StepId": 1,
+        "DialogType": 0,
+        "DialogText": "",
+        "DialogOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  }
+]

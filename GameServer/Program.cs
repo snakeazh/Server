@@ -1,0 +1,105 @@
+using System.Text;
+using System.Text.Json;
+using Config;
+using Server.Shared.Configuration;
+using GameServer.Core.Network.SessionManager;
+using GameServer.Game.Application;
+using GameServer.Game.Application.Handlers;
+using GameServer.Game.Application.Login;
+using GameServer.Game.Application.Packets;
+using GameServer.Game.Application.Packets.Handlers;
+using GameServer.Hosting;
+using GameServer.Infrastructure.Redis;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Options;
+using StackExchange.Redis;
+
+namespace GameServer;
+
+internal static class Program
+{
+    private static async Task Main(string[] args)
+    {
+        var builder = Host.CreateApplicationBuilder(args);
+
+        builder.Services.Configure<GameServerOptions>(
+            builder.Configuration.GetSection(GameServerOptions.SectionName));
+        builder.Services.Configure<LubanDataOptions>(
+            builder.Configuration.GetSection(LubanDataOptions.SectionName));
+        builder.Services.Configure<RedisOptions>(
+            builder.Configuration.GetSection(RedisOptions.SectionName));
+
+        builder.Services.AddSingleton(sp =>
+        {
+            var opt = sp.GetRequiredService<IOptions<LubanDataOptions>>().Value;
+            var dir = Path.Combine(AppContext.BaseDirectory, opt.DataDirectory);
+            if (!Directory.Exists(dir))
+                throw new DirectoryNotFoundException(
+                    $"Luban 数据目录不存在: {dir}。请将 Luban 导出的 json 放入该目录，或修改配置 Luban:DataDirectory。");
+
+            return new Tables(name =>
+            {
+                var path = Path.Combine(dir, name + ".json");
+                if (!File.Exists(path))
+                    throw new FileNotFoundException($"缺少 Luban 表文件: {path}", path);
+
+                var text = File.ReadAllText(path, Encoding.UTF8);
+                using var doc = JsonDocument.Parse(text);
+                return doc.RootElement.Clone();
+            });
+        });
+
+        builder.Services.AddSingleton<ConnectionPool>();
+        builder.Services.AddSingleton<SessionService>();
+        builder.Services.AddSingleton<InMemoryLoginSessionStore>();
+        builder.Services.AddSingleton<InMemoryLoginAccountLock>();
+        builder.Services.AddSingleton<RedisKeyBuilder>();
+        builder.Services.AddSingleton<ILoginApplicationService, LoginApplicationService>();
+        builder.Services.AddSingleton<IConnectionMultiplexer>(sp =>
+        {
+            var redisOptions = sp.GetRequiredService<IOptions<RedisOptions>>().Value;
+            if (!redisOptions.Enabled)
+                throw new InvalidOperationException("Redis is disabled.");
+
+            var multiplexer = ConnectionMultiplexer.Connect(redisOptions.Configuration);
+            sp.GetRequiredService<IHostApplicationLifetime>().ApplicationStopping.Register(() => multiplexer.Dispose());
+            return multiplexer;
+        });
+        builder.Services.AddSingleton<ILoginSessionStore>(sp =>
+        {
+            var redisOptions = sp.GetRequiredService<IOptions<RedisOptions>>().Value;
+            if (!redisOptions.Enabled)
+                return sp.GetRequiredService<InMemoryLoginSessionStore>();
+
+            var options = sp.GetRequiredService<IOptions<RedisOptions>>();
+            var keyBuilder = sp.GetRequiredService<RedisKeyBuilder>();
+            var multiplexer = sp.GetRequiredService<IConnectionMultiplexer>();
+            return new RedisLoginSessionStore(multiplexer, keyBuilder, options);
+        });
+        builder.Services.AddSingleton<ILoginAccountLock>(sp =>
+        {
+            var redisOptions = sp.GetRequiredService<IOptions<RedisOptions>>().Value;
+            if (!redisOptions.Enabled)
+                return sp.GetRequiredService<InMemoryLoginAccountLock>();
+
+            var options = sp.GetRequiredService<IOptions<RedisOptions>>();
+            var keyBuilder = sp.GetRequiredService<RedisKeyBuilder>();
+            var multiplexer = sp.GetRequiredService<IConnectionMultiplexer>();
+            return new RedisLoginAccountLock(multiplexer, keyBuilder, options);
+        });
+        builder.Services.AddSingleton<ICommandHandler, PingCommandHandler>();
+        builder.Services.AddSingleton<ICommandDispatcher, CommandDispatcher>();
+        builder.Services.AddSingleton<IGamePacketHandler, LoginRequestPacketHandler>();
+        builder.Services.AddSingleton<IGamePacketHandler, HeartbeatPingPacketHandler>();
+        builder.Services.AddSingleton<IGamePacketHandler, PingRequestPacketHandler>();
+        builder.Services.AddSingleton<IGamePacketDispatcher, GamePacketDispatcher>();
+        builder.Services.AddHostedService<GameSuperSocketHostedService>();
+        builder.Services.AddHostedService<GamePacketHttpHostedService>();
+        builder.Services.AddHostedService<ConsoleEnterShutdownHostedService>();
+
+        var host = builder.Build();
+        _ = host.Services.GetRequiredService<Tables>();
+        await host.RunAsync();
+    }
+}
