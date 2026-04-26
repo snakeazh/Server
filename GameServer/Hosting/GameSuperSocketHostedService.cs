@@ -10,7 +10,7 @@ internal sealed class GameSuperSocketHostedService : IHostedService, IDisposable
 {
     private readonly ConnectionPool _pool;
     private readonly SessionService _sessions;
-    private readonly IGamePacketDispatcher _dispatcher;
+    private readonly IGameEnvelopeDispatcher _dispatcher;
     private readonly GameServerOptions _options;
     private HeartbeatService? _heartbeat;
     private IHost? _tcpHost;
@@ -19,7 +19,7 @@ internal sealed class GameSuperSocketHostedService : IHostedService, IDisposable
     public GameSuperSocketHostedService(
         ConnectionPool pool,
         SessionService sessions,
-        IGamePacketDispatcher dispatcher,
+        IGameEnvelopeDispatcher dispatcher,
         IOptions<GameServerOptions> options)
     {
         _pool = pool;

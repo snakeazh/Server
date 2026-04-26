@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package gameprotocol;
+
+option csharp_namespace = "GameProtocol.Protobuf";
+
+import "Protos/ids.proto";
+
+// 统一外层包：传输层只关心 MessageId + payload(bytes)。
+message Envelope {
+  MessageId id = 1;
+  bytes payload = 2;
+
+  // 可选：请求序号/跟踪
+  uint32 seq = 3;
+
+  // 可选：鉴权
+  string session_token = 4;
+}
+

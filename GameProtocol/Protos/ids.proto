@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package gameprotocol;
+
+option csharp_namespace = "GameProtocol.Protobuf";
+
+// 协议消息号：服务端/客户端/工具统一来源（永不复用旧编号）。
+enum MessageId {
+  MSG_NONE = 0;
+
+  // 兼容现有 MessagePack 的消息号（GameProtocol.Messages 上的 [MessageId]）
+  MSG_LOGIN_REQUEST = 0x1001;
+  MSG_LOGIN_RESPONSE = 0x1002;
+
+  // 心跳
+  MSG_HEARTBEAT_PING = 0x1003;
+  MSG_HEARTBEAT_PONG = 0x1004;
+
+  // 调试 ping
+  MSG_PING_REQUEST = 0x1005;
+  MSG_PING_RESPONSE = 0x1006;
+
+  // 通用错误
+  MSG_ERROR_RESPONSE = 0x1FFF;
+}
+

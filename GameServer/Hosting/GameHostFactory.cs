@@ -1,8 +1,8 @@
 using System.Linq;
 using System.Text;
-using GameProtocol;
-using GameProtocol.Messages;
+using GameProtocol.Protobuf;
 using GameProtocol.Serialization;
+using Google.Protobuf;
 using GameServer.Core.Network.SessionManager;
 using GameServer.Core.Network.SuperSocket;
 using GameServer.Game.Application;
@@ -25,10 +25,10 @@ internal static class GameHostFactory
         bool udp,
         ConnectionPool pool,
         SessionService sessionService,
-        IGamePacketDispatcher dispatcher)
+        IGameEnvelopeDispatcher dispatcher)
     {
         ISuperSocketHostBuilder<LengthPrefixedPackageInfo> builder =
-            SuperSocketHostBuilder.Create<LengthPrefixedPackageInfo, LengthPrefixedMessagePackPipelineFilter>();
+            SuperSocketHostBuilder.Create<LengthPrefixedPackageInfo, LengthPrefixedProtobufPipelineFilter>();
 
         if (udp)
             builder = builder.UseUdp();
@@ -61,20 +61,17 @@ internal static class GameHostFactory
                 if (session.DataContext is not SuperSocketConnectionAdapter adapter)
                     return;
 
-                if (!TryDecodeIncomingPacket(package.Body.Span, out var requestPacket))
+                if (!TryDecodeIncomingEnvelope(package.Body.Span, out var requestEnvelope))
                 {
-                    var err = LengthPrefixedMessagePack.Encode(new ErrorResponse
-                    {
-                        Code = 400,
-                        Message = "bad_frame"
-                    });
+                    var errEnvelope = MakeErrorEnvelope(null, 400, "bad_frame");
+                    var err = LengthPrefixedProtobuf.EncodeEnvelope(errEnvelope);
                     await session.SendAsync(err);
                     return;
                 }
 
                 var context = new CommandContext(name, adapter.Id, udp);
-                var result = await dispatcher.DispatchAsync(requestPacket!, context, CancellationToken.None);
-                var frame = LengthPrefixedMessagePack.Encode(result);
+                var resultEnvelope = await dispatcher.DispatchAsync(requestEnvelope!, context, CancellationToken.None);
+                var frame = LengthPrefixedProtobuf.EncodeEnvelope(resultEnvelope);
 
                 adapter.NotifyData(frame);
                 await session.SendAsync(frame);
@@ -83,17 +80,27 @@ internal static class GameHostFactory
             .Build();
     }
 
-    private static bool TryDecodeIncomingPacket(ReadOnlySpan<byte> data, out IGamePacket? packet)
+    private static Envelope MakeErrorEnvelope(Envelope? req, int code, string message)
     {
-        packet = null;
+        var err = new ErrorResponse { Code = code, Message = message };
+        return new Envelope
+        {
+            Id = MessageId.MsgErrorResponse,
+            Seq = req?.Seq ?? 0,
+            SessionToken = req?.SessionToken ?? "",
+            Payload = err.ToByteString()
+        };
+    }
 
-        // 路径1：SuperSocket pipeline 已经帮我们切出 body，仅需反序列化 MessagePack 包体。
+    private static bool TryDecodeIncomingEnvelope(ReadOnlySpan<byte> data, out Envelope? envelope)
+    {
+        envelope = null;
+
+        // 路径1：SuperSocket pipeline 已经帮我们切出 body，仅需反序列化 Protobuf 包体。
         try
         {
-            packet = MessagePack.MessagePackSerializer.Deserialize<IGamePacket>(
-                data.ToArray(),
-                LengthPrefixedMessagePack.SerializerOptions);
-            return packet is not null;
+            envelope = LengthPrefixedProtobuf.DecodeEnvelopeBody(data);
+            return envelope is not null;
         }
         catch
         {
@@ -101,10 +108,10 @@ internal static class GameHostFactory
         }
 
         // 路径2：兼容带长度前缀的完整 frame（某些接入方式可能直接透传整帧）。
-        if (LengthPrefixedMessagePack.TryDecode(data, out var consumed, out var framedPacket) &&
-            framedPacket is not null && consumed == data.Length)
+        if (LengthPrefixedProtobuf.TryDecodeEnvelope(data, out var consumed, out var framedEnvelope) &&
+            framedEnvelope is not null && consumed == data.Length)
         {
-            packet = framedPacket;
+            envelope = framedEnvelope;
             return true;
         }
 

@@ -1,4 +1,4 @@
-using GameProtocol.Messages;
+using GameProtocol.Protobuf;
 
 namespace GameServer.Game.Application.Login;
 

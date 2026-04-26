@@ -1,19 +1,19 @@
 using System.Net;
-using GameProtocol;
-using GameProtocol.Messages;
+using GameProtocol.Protobuf;
 using GameProtocol.Serialization;
 using GameServer.Game.Application;
 using GameServer.Game.Application.Packets;
+using Google.Protobuf;
 using Microsoft.Extensions.Hosting;
 
 namespace GameServer.Hosting;
 
 internal sealed class GamePacketHttpHostedService : BackgroundService
 {
-    private readonly IGamePacketDispatcher _dispatcher;
+    private readonly IGameEnvelopeDispatcher _dispatcher;
     private readonly HttpListener _listener = new();
 
-    public GamePacketHttpHostedService(IGamePacketDispatcher dispatcher)
+    public GamePacketHttpHostedService(IGameEnvelopeDispatcher dispatcher)
     {
         _dispatcher = dispatcher;
         _listener.Prefixes.Add("http://127.0.0.1:18080/");
@@ -63,28 +63,20 @@ internal sealed class GamePacketHttpHostedService : BackgroundService
             await req.InputStream.CopyToAsync(ms, cancellationToken);
             var frame = ms.ToArray();
 
-            if (!LengthPrefixedMessagePack.TryDecode(frame, out var consumed, out var packet) ||
-                packet is null || consumed != frame.Length)
+            if (!LengthPrefixedProtobuf.TryDecodeEnvelope(frame, out var consumed, out var envelope) ||
+                envelope is null || consumed != frame.Length)
             {
-                await WritePacketAsync(resp, new ErrorResponse
-                {
-                    Code = 400,
-                    Message = "bad_frame"
-                }, cancellationToken);
+                await WriteEnvelopeAsync(resp, MakeErrorEnvelope(null, 400, "bad_frame"), cancellationToken);
                 return;
             }
 
             var cmdContext = new CommandContext("GameHttp", Guid.Empty, false);
-            IGamePacket result = await _dispatcher.DispatchAsync(packet, cmdContext, cancellationToken);
-            await WritePacketAsync(resp, result, cancellationToken);
+            Envelope result = await _dispatcher.DispatchAsync(envelope, cmdContext, cancellationToken);
+            await WriteEnvelopeAsync(resp, result, cancellationToken);
         }
         catch (Exception ex)
         {
-            await WritePacketAsync(resp, new ErrorResponse
-            {
-                Code = 500,
-                Message = $"server_error:{ex.GetType().Name}"
-            }, cancellationToken);
+            await WriteEnvelopeAsync(resp, MakeErrorEnvelope(null, 500, $"server_error:{ex.GetType().Name}"), cancellationToken);
         }
         finally
         {
@@ -92,9 +84,21 @@ internal sealed class GamePacketHttpHostedService : BackgroundService
         }
     }
 
-    private static async Task WritePacketAsync(HttpListenerResponse response, IGamePacket packet, CancellationToken cancellationToken)
+    private static Envelope MakeErrorEnvelope(Envelope? req, int code, string message)
     {
-        var bytes = LengthPrefixedMessagePack.Encode(packet);
+        var err = new ErrorResponse { Code = code, Message = message };
+        return new Envelope
+        {
+            Id = MessageId.MsgErrorResponse,
+            Seq = req?.Seq ?? 0,
+            SessionToken = req?.SessionToken ?? "",
+            Payload = err.ToByteString()
+        };
+    }
+
+    private static async Task WriteEnvelopeAsync(HttpListenerResponse response, Envelope envelope, CancellationToken cancellationToken)
+    {
+        var bytes = LengthPrefixedProtobuf.EncodeEnvelope(envelope);
         response.StatusCode = (int)HttpStatusCode.OK;
         response.ContentLength64 = bytes.Length;
         await response.OutputStream.WriteAsync(bytes, cancellationToken);

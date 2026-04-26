@@ -1,4 +1,4 @@
-using GameProtocol.Messages;
+using GameProtocol.Protobuf;
 
 namespace GameServer.Game.Application.Login;
 
@@ -25,7 +25,8 @@ internal sealed class LoginApplicationService : ILoginApplicationService
             return new LoginResponse
             {
                 Ok = false,
-                Message = "username_required"
+                Message = "username_required",
+                SessionToken = ""
             };
         }
 

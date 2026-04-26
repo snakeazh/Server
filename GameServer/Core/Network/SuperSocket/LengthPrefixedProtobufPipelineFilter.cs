@@ -5,16 +5,16 @@ using SuperSocket.ProtoBase;
 
 namespace GameServer.Core.Network.SuperSocket;
 
-internal sealed class LengthPrefixedMessagePackPipelineFilter : FixedHeaderPipelineFilter<LengthPrefixedPackageInfo>
+internal sealed class LengthPrefixedProtobufPipelineFilter : FixedHeaderPipelineFilter<LengthPrefixedPackageInfo>
 {
-    public LengthPrefixedMessagePackPipelineFilter() : base(LengthPrefixedMessagePack.LengthFieldSize)
+    public LengthPrefixedProtobufPipelineFilter() : base(LengthPrefixedProtobuf.LengthFieldSize)
     {
     }
 
     protected override int GetBodyLengthFromHeader(ref ReadOnlySequence<byte> buffer)
     {
-        Span<byte> header = stackalloc byte[LengthPrefixedMessagePack.LengthFieldSize];
-        buffer.Slice(0, LengthPrefixedMessagePack.LengthFieldSize).CopyTo(header);
+        Span<byte> header = stackalloc byte[LengthPrefixedProtobuf.LengthFieldSize];
+        buffer.Slice(0, LengthPrefixedProtobuf.LengthFieldSize).CopyTo(header);
         var bodyLength = BinaryPrimitives.ReadInt32BigEndian(header);
         return bodyLength < 0 ? 0 : bodyLength;
     }
@@ -24,3 +24,4 @@ internal sealed class LengthPrefixedMessagePackPipelineFilter : FixedHeaderPipel
         return new LengthPrefixedPackageInfo(buffer.ToArray());
     }
 }
+

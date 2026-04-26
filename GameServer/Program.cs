@@ -8,6 +8,7 @@ using GameServer.Game.Application.Handlers;
 using GameServer.Game.Application.Login;
 using GameServer.Game.Application.Packets;
 using GameServer.Game.Application.Packets.Handlers;
+using GameServer.Game.Application.Packets.Auth;
 using GameServer.Hosting;
 using GameServer.Infrastructure.Redis;
 using GameDataBase;
@@ -15,6 +16,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Options;
 using StackExchange.Redis;
+using System.Reflection;
 
 namespace GameServer;
 
@@ -89,12 +91,19 @@ internal static class Program
             var multiplexer = sp.GetRequiredService<IConnectionMultiplexer>();
             return new RedisLoginAccountLock(multiplexer, keyBuilder, options);
         });
-        builder.Services.AddSingleton<ICommandHandler, PingCommandHandler>();
+        builder.Services.AddSingleton<IHandlerAssemblyProvider>(_ =>
+            new HandlerAssemblyProvider(new Assembly[]
+            {
+                // 外部可在这里传入需要扫描的 assembly 列表
+                typeof(PingCommandHandler).Assembly,
+                typeof(GameServer.Game.Application.Packets.Handlers.LoginRequestEnvelopeHandler).Assembly,
+            }));
+        builder.Services.AddSingleton<ICommandHandlerService, CommandHandlerService>();
         builder.Services.AddSingleton<ICommandDispatcher, CommandDispatcher>();
-        builder.Services.AddSingleton<IGamePacketHandler, LoginRequestPacketHandler>();
-        builder.Services.AddSingleton<IGamePacketHandler, HeartbeatPingPacketHandler>();
-        builder.Services.AddSingleton<IGamePacketHandler, PingRequestPacketHandler>();
-        builder.Services.AddSingleton<IGamePacketDispatcher, GamePacketDispatcher>();
+        builder.Services.AddSingleton<IEnvelopeHandlerService, EnvelopeHandlerService>();
+        builder.Services.AddSingleton<IAuthWhitelist, DefaultAuthWhitelist>();
+        builder.Services.AddSingleton<IEnvelopeAuthenticator, SessionEnvelopeAuthenticator>();
+        builder.Services.AddSingleton<IGameEnvelopeDispatcher, GameEnvelopeDispatcher>();
         builder.Services.AddHostedService<GameSuperSocketHostedService>();
         builder.Services.AddHostedService<GamePacketHttpHostedService>();
         builder.Services.AddHostedService<ConsoleEnterShutdownHostedService>();

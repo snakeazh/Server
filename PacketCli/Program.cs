@@ -1,8 +1,8 @@
 using System.Net.Http;
 using System.Net.Sockets;
-using GameProtocol;
-using GameProtocol.Messages;
+using GameProtocol.Protobuf;
 using GameProtocol.Serialization;
+using Google.Protobuf;
 
 static class Program
 {
@@ -17,7 +17,7 @@ static class Program
         var mode = args[0].Trim().ToLowerInvariant();
         var packetType = args[1].Trim().ToLowerInvariant();
 
-        IGamePacket request = BuildRequest(packetType, args.Skip(2).ToArray());
+        var request = BuildRequest(packetType, args.Skip(2).ToArray());
 
         return mode switch
         {
@@ -27,72 +27,87 @@ static class Program
         };
     }
 
-    private static IGamePacket BuildRequest(string packetType, string[] payloadArgs)
+    private static Envelope BuildRequest(string packetType, string[] payloadArgs)
     {
         return packetType switch
         {
-            "login" => new LoginRequest
+            "login" => new Envelope
             {
-                UserName = payloadArgs.ElementAtOrDefault(0) ?? "demo",
-                Password = payloadArgs.ElementAtOrDefault(1) ?? "123456"
+                Id = MessageId.MsgLoginRequest,
+                Seq = 1,
+                Payload = new LoginRequest
+                {
+                    UserName = payloadArgs.ElementAtOrDefault(0) ?? "demo",
+                    Password = payloadArgs.ElementAtOrDefault(1) ?? "123456"
+                }.ToByteString()
             },
-            "heartbeat" => new HeartbeatPing
+            "heartbeat" => new Envelope
             {
-                ClientTimeUtcTicks = DateTime.UtcNow.Ticks
+                Id = MessageId.MsgHeartbeatPing,
+                Seq = 1,
+                Payload = new HeartbeatPing
+                {
+                    ClientTimeUtcTicks = DateTime.UtcNow.Ticks
+                }.ToByteString()
             },
-            "ping" => new PingRequest
+            "ping" => new Envelope
             {
-                Message = payloadArgs.ElementAtOrDefault(0) ?? "ping",
-                SessionToken = payloadArgs.ElementAtOrDefault(1)
+                Id = MessageId.MsgPingRequest,
+                Seq = 1,
+                SessionToken = payloadArgs.ElementAtOrDefault(1) ?? "",
+                Payload = new PingRequest
+                {
+                    Message = payloadArgs.ElementAtOrDefault(0) ?? "ping",
+                }.ToByteString()
             },
             _ => throw new ArgumentException($"未知包类型: {packetType}")
         };
     }
 
-    private static async Task<int> SendByTcpAsync(IGamePacket request)
+    private static async Task<int> SendByTcpAsync(Envelope request)
     {
-        var frame = LengthPrefixedMessagePack.Encode(request);
+        var frame = LengthPrefixedProtobuf.EncodeEnvelope(request);
         using var client = new TcpClient();
         await client.ConnectAsync("127.0.0.1", 8080);
         await using var stream = client.GetStream();
         await stream.WriteAsync(frame);
 
         var responseFrame = await ReadOneFrameAsync(stream);
-        if (!LengthPrefixedMessagePack.TryDecode(responseFrame, out var consumed, out var packet) ||
-            packet is null || consumed != responseFrame.Length)
+        if (!LengthPrefixedProtobuf.TryDecodeEnvelope(responseFrame, out var consumed, out var envelope) ||
+            envelope is null || consumed != responseFrame.Length)
         {
             Console.WriteLine("TCP 响应解码失败。");
             return 2;
         }
 
-        PrintPacket("TCP", packet);
+        PrintPacket("TCP", envelope);
         return 0;
     }
 
-    private static async Task<int> SendByHttpAsync(IGamePacket request)
+    private static async Task<int> SendByHttpAsync(Envelope request)
     {
         using var http = new HttpClient();
-        var frame = LengthPrefixedMessagePack.Encode(request);
+        var frame = LengthPrefixedProtobuf.EncodeEnvelope(request);
         using var content = new ByteArrayContent(frame);
         content.Headers.ContentType = new System.Net.Http.Headers.MediaTypeHeaderValue("application/octet-stream");
 
         using var resp = await http.PostAsync("http://127.0.0.1:18080/packet", content);
         var responseFrame = await resp.Content.ReadAsByteArrayAsync();
 
-        if (!LengthPrefixedMessagePack.TryDecode(responseFrame, out var consumed, out var packet) ||
-            packet is null || consumed != responseFrame.Length)
+        if (!LengthPrefixedProtobuf.TryDecodeEnvelope(responseFrame, out var consumed, out var envelope) ||
+            envelope is null || consumed != responseFrame.Length)
         {
             Console.WriteLine("HTTP 响应解码失败。");
             return 2;
         }
 
-        PrintPacket("HTTP", packet);
+        PrintPacket("HTTP", envelope);
         return 0;
     }
 
     private static async Task<byte[]> ReadOneFrameAsync(NetworkStream stream)
     {
-        var header = new byte[LengthPrefixedMessagePack.LengthFieldSize];
+        var header = new byte[LengthPrefixedProtobuf.LengthFieldSize];
         await ReadExactAsync(stream, header, 0, header.Length);
         var bodyLength = System.Buffers.Binary.BinaryPrimitives.ReadInt32BigEndian(header);
         if (bodyLength < 0)
@@ -119,24 +134,36 @@ static class Program
         }
     }
 
-    private static void PrintPacket(string channel, IGamePacket packet)
+    private static void PrintPacket(string channel, Envelope envelope)
     {
-        switch (packet)
+        switch (envelope.Id)
         {
-            case LoginResponse login:
+            case MessageId.MsgLoginResponse:
+            {
+                var login = LoginResponse.Parser.ParseFrom(envelope.Payload);
                 Console.WriteLine($"[{channel}] LoginResponse ok={login.Ok} msg={login.Message} token={login.SessionToken}");
                 break;
-            case HeartbeatPong pong:
-                Console.WriteLine($"[{channel}] HeartbeatPong client={pong.ClientTimeUtcTicks} server={pong.ServerTimeUtcTicks}");
+            }
+            case MessageId.MsgHeartbeatPong:
+            {
+                var pong = HeartbeatPong.Parser.ParseFrom(envelope.Payload);
+                Console.WriteLine($"[{channel}] HeartbeatPong server={pong.ServerTimeUtcTicks}");
                 break;
-            case PingResponse pong:
-                Console.WriteLine($"[{channel}] PingResponse msg={pong.Message} server={pong.ServerTimeUtcTicks}");
+            }
+            case MessageId.MsgPingResponse:
+            {
+                var pong = PingResponse.Parser.ParseFrom(envelope.Payload);
+                Console.WriteLine($"[{channel}] PingResponse msg={pong.Message}");
                 break;
-            case ErrorResponse err:
+            }
+            case MessageId.MsgErrorResponse:
+            {
+                var err = ErrorResponse.Parser.ParseFrom(envelope.Payload);
                 Console.WriteLine($"[{channel}] ErrorResponse code={err.Code} msg={err.Message}");
                 break;
+            }
             default:
-                Console.WriteLine($"[{channel}] {packet.GetType().Name}");
+                Console.WriteLine($"[{channel}] Envelope id={envelope.Id} payload_len={envelope.Payload.Length}");
                 break;
         }
     }
