@@ -10,6 +10,7 @@ using GameServer.Game.Application.Packets;
 using GameServer.Game.Application.Packets.Handlers;
 using GameServer.Hosting;
 using GameServer.Infrastructure.Redis;
+using GameDataBase;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Options;
@@ -97,6 +98,8 @@ internal static class Program
         builder.Services.AddHostedService<GameSuperSocketHostedService>();
         builder.Services.AddHostedService<GamePacketHttpHostedService>();
         builder.Services.AddHostedService<ConsoleEnterShutdownHostedService>();
+
+        builder.Services.AddGameDataBase(builder.Configuration);
 
         var host = builder.Build();
         _ = host.Services.GetRequiredService<Tables>();

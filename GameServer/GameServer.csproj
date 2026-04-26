@@ -17,6 +17,7 @@
   <ItemGroup>
     <ProjectReference Include="..\GameProtocol\GameProtocol.csproj" />
     <ProjectReference Include="..\Server.Shared.Configuration\Server.Shared.Configuration.csproj" />
+    <ProjectReference Include="..\GameDataBase\GameDataBase.csproj" />
   </ItemGroup>
 
   <ItemGroup>
