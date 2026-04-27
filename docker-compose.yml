@@ -18,8 +18,44 @@ services:
     networks:
       - gs_net
 
+  postgres:
+    image: docker.m.daocloud.io/library/postgres:16-alpine
+    container_name: gs-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: cardwar
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d cardwar"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - gs_net
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: gs-pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5050:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - gs_net
+
 volumes:
   redis_data:
+  postgres_data:
 
 networks:
   gs_net:

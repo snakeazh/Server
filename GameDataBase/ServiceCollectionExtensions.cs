@@ -1,6 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using GameDataBase.Repositories;
 
 namespace GameDataBase;
 
@@ -23,6 +25,13 @@ public static class ServiceCollectionExtensions
                 npgsql.EnableRetryOnFailure(5);
             });
         });
+
+        services.AddScoped<IAccountRepository, AccountRepository>();
+
+        if (options.AutoMigrate)
+        {
+            services.AddHostedService<GameDbAutoMigrateHostedService>();
+        }
 
         return services;
     }

@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace GameDataBase.Entities;
 
-public sealed class AccountEntity
+public sealed class Account
 {
     public Guid AccountId { get; set; }
 
@@ -15,7 +15,5 @@ public sealed class AccountEntity
     public DateTimeOffset CreatedAt { get; set; }
 
     public DateTimeOffset? BannedUntil { get; set; }
-
-    public PlayerEntity? Player { get; set; }
 }
 

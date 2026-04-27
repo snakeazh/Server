@@ -36,10 +36,37 @@ internal static class Program
         builder.Services.AddSingleton(sp =>
         {
             var opt = sp.GetRequiredService<IOptions<LubanDataOptions>>().Value;
-            var dir = Path.Combine(AppContext.BaseDirectory, opt.DataDirectory);
+            var env = sp.GetRequiredService<IHostEnvironment>();
+
+            static string ResolveDir(string contentRoot, string baseDir, string configured)
+            {
+                if (string.IsNullOrWhiteSpace(configured))
+                    return baseDir;
+
+                if (Path.IsPathRooted(configured))
+                    return configured;
+
+                // Prefer content root so `dotnet run` works with repo-relative paths.
+                return Path.Combine(contentRoot, configured);
+            }
+
+            var contentRoot = env.ContentRootPath;
+            var baseDir = AppContext.BaseDirectory;
+            var dir = ResolveDir(contentRoot, baseDir, opt.DataDirectory);
             if (!Directory.Exists(dir))
+            {
+                // Fallback to base directory for published deployments where content root may differ.
+                var fallback = Path.IsPathRooted(opt.DataDirectory)
+                    ? dir
+                    : Path.Combine(baseDir, opt.DataDirectory);
+                dir = Directory.Exists(fallback) ? fallback : dir;
+            }
+
+            if (!Directory.Exists(dir))
+            {
                 throw new DirectoryNotFoundException(
                     $"Luban 数据目录不存在: {dir}。请将 Luban 导出的 json 放入该目录，或修改配置 Luban:DataDirectory。");
+            }
 
             return new Tables(name =>
             {
